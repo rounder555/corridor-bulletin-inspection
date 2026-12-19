@@ -1,0 +1,76 @@
+# corridor_params.yaml — T-0001 冻结参数（键名见 docs/INTERFACES.md 第 4 节）
+# 注意：本文件供 QA 核对（如 AC-7 相机内参）与后续阶段节点读取；
+#       相机实际内参由 Gazebo 依据 hfov/分辨率自动计算，fx/fy/cx/cy 必须与
+#       /camera/color/camera_info 的 K 逐值相等（误差 ≤0.5），已按 hfov=1.047 反算。
+corridor_bringup:
+  ros__parameters:
+    camera:
+      width: 640
+      height: 480
+      fps: 15
+      fx: 554.383      # 实测 /camera/color/camera_info K[0]; 理论 (width/2)/tan(hfov/2)=554.256
+      fy: 554.383      # 实测 K[4]; 方形像素, 与 fx 相等
+      cx: 320.5        # 实测 K[2]; (width-1)/2 = 319.5, Gazebo 取 320.5, 误差 <=0.5 满足 AC-7
+      cy: 240.5        # 实测 K[5]
+      hfov_rad: 1.047
+    lidar:
+      samples: 360
+      range_min: 0.1
+      range_max: 10.0
+      fps: 10
+    sync:
+      max_dt_ms: 50
+    recognition:
+      conf_threshold: 0.6
+    avoidance:
+      min_distance_m: 0.3
+      max_linear_mps: 0.5
+    logging:
+      rate_hz: 10
+
+# T-0007 巡检控制面（键名冻结见 docs/INTERFACES.md §8，默认值同 CONTROL.md §2.4）
+inspection_control:
+  ros__parameters:
+    control:
+      max_linear_mps: 0.50
+      default_speed_mps: 0.30
+      max_angular_rps: 0.80
+      watchdog_s: 1.50
+      estop_hold_s: 0.50
+      sim_only: true
+      total_notices: 4
+
+# T-0002 感知：彩色-深度最大允许时间差（键名冻结见 docs/INTERFACES.md §4，D-018 基线）
+corridor_perception:
+  ros__parameters:
+    sync:
+      max_dt_ms: 50
+
+# T-0004 第一步：最小自动巡检（路径跟随 + 4 块公告栏停靠）+ 纯激光反应式避让（D-040）
+# 说明：patrol.obstacle_stop_m 已被 avoidance.safety_m 取代（表面距口径），保留键不删以免动既有行
+corridor_patrol:
+  ros__parameters:
+    patrol:
+      speed_mps: 0.30
+      dwell_s: 3.0
+      goal_tol_m: 0.15
+      max_angular_rps: 0.60
+      turn_gain: 1.60
+      loop: true
+      loop_pause_s: 5.0
+    # T-0004 纯激光反应式避让（键名见 docs/INTERFACES.md §4）
+    avoidance:
+      safety_m: 0.30              # 车体到障碍物表面的最小间距（停车阈值）
+      front_sector_deg: 120.0     # 前向扇区总张角（±60°），AC 要求 ≥100
+      slow_radius_m: 1.60         # 表面距小于此值开始按比例降速
+      max_linear_mps: 0.50        # 线速度上限（AC-7）
+      max_angular_rps: 0.80       # 角速度上限（AC-7）
+      robot_radius_m: 0.13        # 车体外接半径：雷达读数换算为表面距（底盘 r=0.12）
+      lane_limit_m: 1.05          # 让位车道横向限位（离墙 0.33 m，仍 >0.30）
+      lane_margin_m: 0.10         # 车道可行余量裕度（safety_m + 此值 = 0.40 m，让行余量目标 ≥0.35 m）
+      lookahead_m: 2.00           # 选道预瞄距离（沿行进方向）
+      ttc_s: 4.0                  # 迎面移动障碍按闭合速度提前预瞄的时间
+      brake_lead_s: 0.40          # 制动提前量（v ≤ (表面距-安全距)/此值）；补偿约 0.18 s 链路延迟（T-0004 R2）
+      blocked_width_m: 0.88       # 可通行宽度下限：车宽 0.28 + 两侧各 0.30，低于此值判阻塞（AC-11）
+      path_half_m: 0.30           # 车头净空走廊半宽：横向偏置在此范围内才算挡在前进路径上（制动/急停判据，R7）
+

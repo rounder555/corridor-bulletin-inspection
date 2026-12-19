@@ -1,0 +1,59 @@
+WARNING: topic [/odom] does not appear to be published yet
+average rate: 99.819
+	min: 0.009s max: 0.011s std dev: 0.00021s window: 101
+average rate: 99.821
+	min: 0.009s max: 0.011s std dev: 0.00021s window: 201
+average rate: 99.812
+	min: 0.009s max: 0.011s std dev: 0.00020s window: 301
+average rate: 99.823
+	min: 0.009s max: 0.011s std dev: 0.00022s window: 401
+average rate: 99.842
+	min: 0.009s max: 0.011s std dev: 0.00021s window: 501
+average rate: 99.839
+	min: 0.009s max: 0.011s std dev: 0.00020s window: 601
+average rate: 99.845
+	min: 0.009s max: 0.011s std dev: 0.00020s window: 701
+average rate: 99.845
+	min: 0.009s max: 0.011s std dev: 0.00020s window: 801
+average rate: 99.845
+	min: 0.009s max: 0.011s std dev: 0.00019s window: 901
+average rate: 99.846
+	min: 0.009s max: 0.011s std dev: 0.00019s window: 1001
+average rate: 99.843
+	min: 0.009s max: 0.011s std dev: 0.00019s window: 1101
+average rate: 99.843
+	min: 0.009s max: 0.011s std dev: 0.00018s window: 1201
+average rate: 99.847
+	min: 0.009s max: 0.011s std dev: 0.00018s window: 1301
+average rate: 99.840
+	min: 0.009s max: 0.011s std dev: 0.00018s window: 1401
+average rate: 99.841
+	min: 0.009s max: 0.011s std dev: 0.00018s window: 1501
+average rate: 99.843
+	min: 0.009s max: 0.011s std dev: 0.00018s window: 1601
+average rate: 99.846
+	min: 0.009s max: 0.011s std dev: 0.00017s window: 1701
+average rate: 99.844
+	min: 0.009s max: 0.011s std dev: 0.00017s window: 1801
+average rate: 99.845
+	min: 0.009s max: 0.011s std dev: 0.00017s window: 1901
+average rate: 99.845
+	min: 0.009s max: 0.011s std dev: 0.00017s window: 2001
+average rate: 99.848
+	min: 0.009s max: 0.011s std dev: 0.00017s window: 2101
+average rate: 99.847
+	min: 0.009s max: 0.011s std dev: 0.00017s window: 2201
+average rate: 99.841
+	min: 0.009s max: 0.011s std dev: 0.00017s window: 2301
+average rate: 99.843
+	min: 0.009s max: 0.011s std dev: 0.00017s window: 2401
+average rate: 99.844
+	min: 0.009s max: 0.011s std dev: 0.00017s window: 2501
+average rate: 99.846
+	min: 0.009s max: 0.011s std dev: 0.00017s window: 2601
+average rate: 99.846
+	min: 0.009s max: 0.011s std dev: 0.00017s window: 2701
+average rate: 99.847
+	min: 0.009s max: 0.011s std dev: 0.00017s window: 2801
+average rate: 99.845
+	min: 0.009s max: 0.011s std dev: 0.00017s window: 2901

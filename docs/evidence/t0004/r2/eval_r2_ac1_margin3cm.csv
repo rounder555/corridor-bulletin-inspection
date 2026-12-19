@@ -1,0 +1,2 @@
+scenario,trial,passes,min_surface_m,contacts,max_stop_s,total_s,peak_linear,peak_angular,reaction_s,pass_width_m,note
+ac1,1,6,0.329,0,22.8,320.0,0.3,0.8,,1.32,"垃圾桶(-1.0,0)+花盆(1.4,0) 路线中心；横截面可通行宽度 2.70/2.64 m ≥0.98"

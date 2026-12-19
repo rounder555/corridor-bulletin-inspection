@@ -1,0 +1,36 @@
+{
+  "accepted": true,
+  "visited": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "arrive_s": [
+    4.98,
+    27.83,
+    49.19,
+    73.6
+  ],
+  "dwell_s": [
+    10.02,
+    10.04,
+    11.54,
+    10.1
+  ],
+  "back_home": true,
+  "home_s": 130.92,
+  "total_s": 130.92,
+  "cmd_vel_max_linear": 0.3,
+  "cmd_vel_max_angular": 0.6,
+  "patrol_cmd_msgs": 1311,
+  "final_pose": [
+    -7.71,
+    0.06
+  ],
+  "trace_len": 13038,
+  "min_dist_to_ball_m": [
+    0.695,
+    0.649
+  ]
+}

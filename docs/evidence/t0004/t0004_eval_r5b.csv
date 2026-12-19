@@ -1,0 +1,2 @@
+scenario,trial,passes,min_surface_m,contacts,max_stop_s,total_s,peak_linear,peak_angular,reaction_s,pass_width_m,note
+ac11,1,0,1.869,0,0.0,0.0,0.3,0.8,,0.75,窄缝 0.70 m；阻塞→停稳 0.0 s，停后 5 s 位移 0.017 m，停后最小线速 +0.00 m/s，detail='blocked: no passable width' → PASS

@@ -1,0 +1,13 @@
+material Bulletin/Board02
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture bulletin_02.png
+      }
+    }
+  }
+}

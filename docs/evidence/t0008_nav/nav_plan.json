@@ -1,0 +1,22 @@
+{
+  "start_pose": [
+    -8.0,
+    -0.0
+  ],
+  "goal": [
+    6.5,
+    0.55
+  ],
+  "arrive_pose": [
+    6.398,
+    0.514
+  ],
+  "xy_error_m": 0.108,
+  "seconds": 49.42,
+  "straight_m": 14.51,
+  "plan_len_m": 14.739,
+  "plan_ratio": 1.016,
+  "plan_points": 574,
+  "min_ball_m": 0.405,
+  "peak_speed": null
+}

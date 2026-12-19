@@ -1,0 +1,291 @@
+<?xml version="1.0"?>
+<robot name="corridor_robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- ============ 几何参数 ============ -->
+  <xacro:property name="PI" value="3.14159265"/>
+
+  <xacro:property name="base_radius" value="0.12"/>
+  <xacro:property name="base_length" value="0.10"/>
+  <xacro:property name="base_mass" value="4.0"/>
+
+  <xacro:property name="wheel_radius" value="0.033"/>
+  <xacro:property name="wheel_length" value="0.02"/>
+  <xacro:property name="wheel_mass" value="0.5"/>
+  <xacro:property name="wheel_separation" value="0.24"/>   <!-- 左右轮中心距 -->
+  <xacro:property name="earth_space" value="0.002"/>       <!-- 底盘离地间隙 -->
+
+  <xacro:property name="caster_radius" value="0.008"/>
+  <xacro:property name="caster_mass" value="0.05"/>
+
+  <!-- base_footprint -> base_link 的高度：轮半径 + 间隙 + 底盘半高 -->
+  <xacro:property name="base_link_z" value="${wheel_radius + earth_space + base_length / 2}"/>
+
+  <!-- 相机安装位姿（底盘前方上方），相机沿 +x 看 -->
+  <xacro:property name="camera_x" value="0.12"/>
+  <!-- 相机光心抬到公告栏中心高度 (下沿 1.0 m + 板高 0.9 m / 2 = 1.45 m)，
+       保证机器人在板前 2 m、水平视角下公告栏居中且完整成像 (AC-3) -->
+  <xacro:property name="camera_z" value="1.45"/>
+
+  <!-- 雷达安装位姿（底盘顶部） -->
+  <xacro:property name="laser_z" value="${base_link_z + base_length / 2 + 0.03}"/>
+
+  <!-- ============ base_footprint: 地面投影虚 frame ============ -->
+  <link name="base_footprint">
+    <visual><geometry><sphere radius="0.001"/></geometry></visual>
+  </link>
+
+  <!-- ============ base_link ============ -->
+  <link name="base_link">
+    <visual>
+      <geometry><cylinder radius="${base_radius}" length="${base_length}"/></geometry>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <material name="orange"><color rgba="0.95 0.55 0.15 1.0"/></material>
+    </visual>
+    <collision>
+      <geometry><cylinder radius="${base_radius}" length="${base_length}"/></geometry>
+    </collision>
+    <inertial>
+      <mass value="${base_mass}"/>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <inertia ixx="0.012" ixy="0" ixz="0" iyy="0.012" iyz="0" izz="0.02"/>
+    </inertial>
+  </link>
+
+  <joint name="base_link_to_base_footprint" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="base_link"/>
+    <origin xyz="0 0 ${base_link_z}" rpy="0 0 0"/>
+  </joint>
+
+  <!-- ============ 驱动轮宏 ============ -->
+  <xacro:macro name="add_wheel" params="name flag">
+    <link name="${name}_wheel">
+      <visual>
+        <geometry><cylinder radius="${wheel_radius}" length="${wheel_length}"/></geometry>
+        <origin xyz="0 0 0" rpy="${PI/2} 0 0"/>
+        <material name="black"><color rgba="0.05 0.05 0.05 1.0"/></material>
+      </visual>
+      <collision>
+        <geometry><cylinder radius="${wheel_radius}" length="${wheel_length}"/></geometry>
+        <origin xyz="0 0 0" rpy="${PI/2} 0 0"/>
+      </collision>
+      <inertial>
+        <mass value="${wheel_mass}"/>
+        <inertia ixx="0.0002" ixy="0" ixz="0" iyy="0.0002" iyz="0" izz="0.0002"/>
+      </inertial>
+    </link>
+    <joint name="${name}_wheel_joint" type="continuous">
+      <parent link="base_link"/>
+      <child link="${name}_wheel"/>
+      <!-- 轮心高度 = base_link_z - wheel_radius（相对 base_link） -->
+      <origin xyz="0 ${flag * wheel_separation / 2} ${-(base_length / 2 + earth_space)}" rpy="0 0 0"/>
+      <axis xyz="0 1 0"/>
+    </joint>
+  </xacro:macro>
+
+  <xacro:add_wheel name="left" flag="1"/>
+  <xacro:add_wheel name="right" flag="-1"/>
+
+  <!-- ============ 前后万向轮（支撑球） ============ -->
+  <xacro:macro name="add_caster" params="name flag">
+    <link name="${name}_caster">
+      <visual><geometry><sphere radius="${caster_radius}"/></geometry>
+      <material name="dark"><color rgba="0.2 0.2 0.2 1.0"/></material>
+    </visual>
+    <collision><geometry><sphere radius="${caster_radius}"/></geometry></collision>
+    <inertial>
+      <mass value="${caster_mass}"/>
+      <inertia ixx="1e-5" ixy="0" ixz="0" iyy="1e-5" iyz="0" izz="1e-5"/>
+    </inertial>
+  </link>
+  <joint name="${name}_caster_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="${name}_caster"/>
+    <!-- 球心高度需使球底与轮底同高（都接触地面）：
+         轮底 = -(base_link_z) 相对 base_link；故球心 z = -(base_link_z - caster_radius)。
+         旧值 -(base_length/2 + earth_space) 会让球悬空 2.5cm，车体只能靠两轮支撑
+         并倾倒约 16°（AC-3 相机不水平）。 -->
+    <origin xyz="${flag * 0.09} 0 ${-(base_link_z - caster_radius)}" rpy="0 0 0"/>
+  </joint>
+  </xacro:macro>
+
+  <xacro:add_caster name="front" flag="1"/>
+  <xacro:add_caster name="back" flag="-1"/>
+
+  <!-- ============ 激光雷达 link ============ -->
+  <link name="laser_link">
+    <visual>
+      <geometry><cylinder radius="0.04" length="0.04"/></geometry>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <material name="lidar"><color rgba="0.1 0.1 0.1 1.0"/></material>
+    </visual>
+    <collision><geometry><cylinder radius="0.04" length="0.04"/></geometry></collision>
+    <inertial>
+      <mass value="0.1"/>
+      <inertia ixx="1e-4" ixy="0" ixz="0" iyy="1e-4" iyz="0" izz="1e-4"/>
+    </inertial>
+  </link>
+  <joint name="laser_to_base_link" type="fixed">
+    <parent link="base_link"/>
+    <child link="laser_link"/>
+    <origin xyz="0 0 ${laser_z - base_link_z}" rpy="0 0 0"/>
+  </joint>
+
+  <!-- ============ 相机桅杆 link（把相机托到公告栏中心高度） ============ -->
+  <link name="camera_mast">
+    <visual>
+      <geometry><cylinder radius="0.015" length="${camera_z - base_link_z}"/></geometry>
+      <origin xyz="0 0 ${(camera_z - base_link_z) / 2}" rpy="0 0 0"/>
+      <material name="mast"><color rgba="0.3 0.3 0.3 1.0"/></material>
+    </visual>
+    <!-- 故意不设 collision：细长桅杆的碰撞体会与地面/轮子干涉，
+         把车体顶成 ~16° 俯仰，破坏相机水平（AC-3）。仅保留视觉与惯性。 -->
+    <inertial>
+      <mass value="0.02"/>
+      <origin xyz="0 0 ${(camera_z - base_link_z) / 2}" rpy="0 0 0"/>
+      <inertia ixx="2e-5" ixy="0" ixz="0" iyy="2e-5" iyz="0" izz="5e-6"/>
+    </inertial>
+  </link>
+  <joint name="mast_to_base_link" type="fixed">
+    <parent link="base_link"/>
+    <child link="camera_mast"/>
+    <origin xyz="${camera_x} 0 0" rpy="0 0 0"/>
+  </joint>
+
+  <!-- ============ 相机 link（沿 +x 看） ============ -->
+  <link name="camera_link">
+    <visual>
+      <geometry><box size="0.03 0.06 0.04"/></geometry>
+      <material name="cam"><color rgba="0.1 0.1 0.15 1.0"/></material>
+    </visual>
+    <collision><geometry><box size="0.03 0.06 0.04"/></geometry></collision>
+    <inertial>
+      <mass value="0.05"/>
+      <inertia ixx="1e-5" ixy="0" ixz="0" iyy="1e-5" iyz="0" izz="1e-5"/>
+    </inertial>
+  </link>
+  <joint name="camera_to_mast" type="fixed">
+    <parent link="camera_mast"/>
+    <child link="camera_link"/>
+    <origin xyz="0 0 ${camera_z - base_link_z}" rpy="0 0 0"/>
+  </joint>
+
+  <!-- ============ Gazebo: 激光雷达插件 ============ -->
+  <gazebo reference="laser_link">
+    <sensor type="ray" name="lidar_sensor">
+      <pose>0 0 0 0 0 0</pose>
+      <visualize>false</visualize>
+      <!-- RTF 约 0.9 时, 配 12 实测约 10.8 Hz, 满足 AC-5 的 >=9 Hz -->
+      <update_rate>12</update_rate>
+      <ray>
+        <scan>
+          <horizontal>
+            <samples>360</samples>
+            <resolution>1</resolution>
+            <min_angle>-3.141592</min_angle>
+            <max_angle>3.141592</max_angle>
+          </horizontal>
+        </scan>
+        <range>
+          <min>0.10</min>
+          <max>10.0</max>
+          <resolution>0.01</resolution>
+        </range>
+        <noise>
+          <type>gaussian</type>
+          <mean>0.0</mean>
+          <stddev>0.01</stddev>
+        </noise>
+      </ray>
+      <plugin name="gazebo_ros_laser" filename="libgazebo_ros_ray_sensor.so">
+        <ros>
+          <remapping>~/out:=scan</remapping>
+        </ros>
+        <output_type>sensor_msgs/LaserScan</output_type>
+        <frame_name>laser_link</frame_name>
+      </plugin>
+    </sensor>
+  </gazebo>
+
+  <!-- ============ Gazebo: 彩色 + 深度相机插件 ============ -->
+  <!-- 插件把 color/depth/points 全部标成同一个 frame (camera_link)，
+       不符合 INTERFACES 冻结表（color→camera_color_optical_frame，
+       depth/points→camera_depth_optical_frame）。
+       策略：插件先发布到内部 /camera/raw/*，再由 corridor_bringup 的
+       camera_frame_republisher 节点改写 header.frame_id 后重发到
+       规范话题（/camera/color/image_raw 等）。 -->
+  <gazebo reference="camera_link">
+    <sensor type="depth" name="camera_sensor">
+      <pose>0 0 0 0 0 0</pose>
+      <visualize>false</visualize>
+      <update_rate>20</update_rate>
+      <camera>
+        <horizontal_fov>1.047</horizontal_fov>
+        <image>
+          <width>640</width>
+          <height>480</height>
+          <format>R8G8B8</format>
+        </image>
+        <clip>
+          <near>0.05</near>
+          <far>10.0</far>
+        </clip>
+      </camera>
+      <plugin name="camera_controller" filename="libgazebo_ros_camera.so">
+        <ros>
+          <namespace>/camera</namespace>
+          <remapping>color/image_raw:=raw/color/image_raw</remapping>
+          <remapping>color/camera_info:=raw/color/camera_info</remapping>
+          <remapping>color/depth/image_raw:=raw/depth/image_raw</remapping>
+          <remapping>color/depth/camera_info:=raw/depth/camera_info</remapping>
+          <remapping>color/points:=raw/depth/points</remapping>
+        </ros>
+        <camera_name>color</camera_name>
+        <frame_name>camera_link</frame_name>
+        <min_depth>0.05</min_depth>
+        <max_depth>10.0</max_depth>
+      </plugin>
+    </sensor>
+  </gazebo>
+
+  <!-- ============ Gazebo: 差速驱动插件 ============ -->
+  <!-- 发布 /odom 与 TF odom -> base_footprint，订阅 /cmd_vel -->
+  <gazebo>
+    <plugin name="diff_drive" filename="libgazebo_ros_diff_drive.so">
+      <ros>
+        <remapping>cmd_vel:=cmd_vel</remapping>
+        <remapping>odom:=odom</remapping>
+      </ros>
+      <left_joint>left_wheel_joint</left_joint>
+      <right_joint>right_wheel_joint</right_joint>
+      <wheel_separation>${wheel_separation}</wheel_separation>
+      <wheel_diameter>${2 * wheel_radius}</wheel_diameter>
+      <max_wheel_torque>20</max_wheel_torque>
+      <max_wheel_acceleration>40.0</max_wheel_acceleration>
+      <publish_odom>true</publish_odom>
+      <publish_odom_tf>true</publish_odom_tf>
+      <publish_wheel_tf>true</publish_wheel_tf>
+      <odometry_frame>odom</odometry_frame>
+      <robot_base_frame>base_footprint</robot_base_frame>
+    </plugin>
+  </gazebo>
+
+  <!-- 轮子与地面摩擦 -->
+  <gazebo reference="left_wheel">
+    <mu1>1.0</mu1><mu2>1.0</mu2>
+  </gazebo>
+  <gazebo reference="right_wheel">
+    <mu1>1.0</mu1><mu2>1.0</mu2>
+  </gazebo>
+
+  <!-- 万向支撑球（固定球体）用默认摩擦会像刹车一样拖住车体：
+       实测直接向 /cmd_vel 发 0.20 m/s 持续 6 s，轮子空转、车体只移动 0.003 m。
+       故把球体摩擦降到 0.01，让驱动轮承担全部牵引。 -->
+  <gazebo reference="front_caster">
+    <mu1>0.01</mu1><mu2>0.01</mu2>
+  </gazebo>
+  <gazebo reference="back_caster">
+    <mu1>0.01</mu1><mu2>0.01</mu2>
+  </gazebo>
+
+</robot>

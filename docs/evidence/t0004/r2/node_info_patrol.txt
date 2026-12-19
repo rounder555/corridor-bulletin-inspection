@@ -1,0 +1,28 @@
+/corridor_patrol
+  Subscribers:
+    /clock: rosgraph_msgs/msg/Clock
+    /inspection/enabled: std_msgs/msg/Bool
+    /inspection/state: corridor_interfaces/msg/InspectionState
+    /odom: nav_msgs/msg/Odometry
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /scan: sensor_msgs/msg/LaserScan
+  Publishers:
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /patrol/blocked: std_msgs/msg/Bool
+    /patrol/cmd_vel: geometry_msgs/msg/Twist
+    /rosout: rcl_interfaces/msg/Log
+  Service Servers:
+    /corridor_patrol/describe_parameters: rcl_interfaces/srv/DescribeParameters
+    /corridor_patrol/get_parameter_types: rcl_interfaces/srv/GetParameterTypes
+    /corridor_patrol/get_parameters: rcl_interfaces/srv/GetParameters
+    /corridor_patrol/list_parameters: rcl_interfaces/srv/ListParameters
+    /corridor_patrol/set_parameters: rcl_interfaces/srv/SetParameters
+    /corridor_patrol/set_parameters_atomically: rcl_interfaces/srv/SetParametersAtomically
+  Service Clients:
+
+  Action Servers:
+
+  Action Clients:
+
+Node not found
+Double value is: 0.88

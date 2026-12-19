@@ -1,0 +1,13 @@
+[INFO] [1797221587.018731719] [t0002_sampler]: camera extrinsic(base_footprint->camera) t=(0.120, 0.000, 1.450)
+[INFO] [1797221599.354929869] [t0002_sampler]: 结果已写入 /tmp/r7/samples（samples.csv / summary.txt / 4 张首帧图）
+
+===== SUMMARY =====
+T-0002 固定机位采样结果（40 帧）
+recall_hits=40/40 (100.0%) 判定线 >= 36/40 (90%)
+false_positive_per_frame_avg=0.00 (<=0.5)  max=0 (<=1)
+backproject_in_range=40/40 (100.0%) 判定线 >=90%
+world_x_err_max=0.003 m 判定线 <=0.35 m
+frame_id_all_frozen=yes
+
+recall_pass=True fp_pass=True proj_pass=True x_pass=True
+===================

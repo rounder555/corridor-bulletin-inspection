@@ -1,0 +1,7 @@
+# 急停（T-0007，字段冻结见 docs/INTERFACES.md §8）
+bool engage                     # true=急停，false=解除
+string client_id                # 操作者
+---
+bool accepted                   # 是否执行
+bool estop                      # 当前急停状态
+string message                  # 说明

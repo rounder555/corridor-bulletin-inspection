@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "total_lines": 7829,
+  "total_aligned": 7300,
+  "total_dropped": 529,
+  "window_s": [
+    403.763,
+    463.763
+  ],
+  "window_aligned": 976,
+  "window_dropped": 73,
+  "window_p95_dt_ms": 50.0,
+  "window_dt_max_ms": 50.0,
+  "aligned_over_50": 0,
+  "dropped_dt_min_max": [
+    51.0,
+    151.0
+  ],
+  "error_lines": 0,
+  "last_summary": [
+    "7299",
+    "529",
+    "50.000",
+    "50.0",
+    "2212",
+    "19246",
+    "0.407"
+  ]
+}

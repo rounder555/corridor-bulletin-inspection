@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<title>校园走廊巡检控制台</title>
+<style>
+  :root { --bg:#101418; --panel:#1a2027; --line:#2c353f; --text:#e6edf3; --dim:#8b98a5; --ok:#3fb950; --warn:#d29922; --err:#f85149; --acc:#388bfd; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family: "Segoe UI", "Microsoft YaHei", sans-serif; }
+  header { padding:14px 20px; border-bottom:1px solid var(--line); display:flex; align-items:center; gap:16px; }
+  header h1 { font-size:16px; margin:0; font-weight:600; }
+  .lamp { width:12px; height:12px; border-radius:50%; background:#555; box-shadow:0 0 8px #555; }
+  .lamp.idle { background:var(--dim); box-shadow:0 0 8px var(--dim); }
+  .lamp.auto { background:var(--ok); box-shadow:0 0 10px var(--ok); }
+  .lamp.paused { background:var(--warn); box-shadow:0 0 10px var(--warn); }
+  .lamp.fault { background:var(--err); box-shadow:0 0 10px var(--err); }
+  .lamp.manual { background:var(--acc); box-shadow:0 0 10px var(--acc); }
+  .banner { display:none; background:var(--err); color:#fff; padding:10px 20px; font-weight:600; letter-spacing:1px; }
+  .banner.on { display:block; }
+  main { display:grid; grid-template-columns: 1fr 1fr; gap:16px; padding:16px 20px 40px; max-width:1100px; }
+  section { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:14px 16px; }
+  section h2 { font-size:13px; margin:0 0 12px; color:var(--dim); font-weight:600; letter-spacing:1px; }
+  button { background:#222b34; color:var(--text); border:1px solid var(--line); border-radius:6px; padding:8px 14px; font-size:13px; cursor:pointer; }
+  button:hover:not(:disabled) { border-color:var(--acc); }
+  button:disabled { opacity:.35; cursor:not-allowed; }
+  button.danger { background:#3d1418; border-color:#6b2027; color:#ffb3b8; }
+  button.primary { background:#12304f; border-color:#1f5c94; color:#cfe6ff; }
+  .row { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:10px; }
+  .kv { display:grid; grid-template-columns: 110px 1fr; gap:6px 12px; font-size:13px; }
+  .kv span:first-child { color:var(--dim); }
+  #log { height:180px; overflow:auto; background:#0c1014; border:1px solid var(--line); border-radius:6px; padding:8px; font-family: Consolas, monospace; font-size:12px; line-height:1.5; }
+  #log div { white-space:pre-wrap; }
+  #log .err { color:var(--err); }
+  #log .ok { color:var(--ok); }
+  .pad { display:grid; grid-template-columns:repeat(3,56px); grid-template-rows:repeat(2,48px); gap:6px; }
+  .pad button { width:56px; padding:0; font-size:18px; }
+  .pad .blank { visibility:hidden; }
+  input[type=range] { width:220px; vertical-align:middle; }
+  .hint { color:var(--dim); font-size:12px; line-height:1.6; }
+  footer { position:fixed; bottom:0; left:0; right:0; padding:6px 20px; font-size:12px; color:var(--dim); background:#0c1014; border-top:1px solid var(--line); }
+</style>
+</head>
+<body>
+<header>
+  <span id="lamp" class="lamp idle"></span>
+  <h1>校园走廊巡检控制台</h1>
+  <span id="stateText" class="hint">未连接</span>
+  <span id="modeText" class="hint"></span>
+</header>
+
+<div id="estopBanner" class="banner">急停已生效 · 所有运动指令被丢弃</div>
+
+<main>
+  <section>
+    <h2>巡检状态</h2>
+    <div class="kv">
+      <span>状态</span><span id="kvState">-</span>
+      <span>模式</span><span id="kvMode">-</span>
+      <span>限速 (m/s)</span><span id="kvSpeed">-</span>
+      <span>进度</span><span id="kvProgress">-</span>
+      <span>已识别 / 总数</span><span id="kvRecognized">-</span>
+      <span>说明</span><span id="kvDetail">-</span>
+      <span>控制权</span><span id="kvClient">-</span>
+    </div>
+    <p class="hint" id="clientIdHint"></p>
+  </section>
+
+  <section>
+    <h2>巡检命令</h2>
+    <div class="row">
+      <button id="btnStart" class="primary">开始巡检</button>
+      <button id="btnPause">暂停</button>
+      <button id="btnResume">继续</button>
+      <button id="btnStop">停止</button>
+      <button id="btnReset">重置</button>
+    </div>
+    <h2 style="margin-top:16px">安全</h2>
+    <div class="row">
+      <button id="btnEstop" class="danger">急停</button>
+      <button id="btnEstopRelease">解除急停</button>
+    </div>
+    <h2 style="margin-top:16px">手动模式</h2>
+    <div class="row">
+      <button id="btnManual">进入手动</button>
+      <button id="btnManualExit">退出手动</button>
+    </div>
+    <p class="hint">进入手动后按方向键行走，松开即停；页面失焦或关闭后由看门狗停车。</p>
+  </section>
+
+  <section>
+    <h2>手动方向（需手动模式）</h2>
+    <div class="pad">
+      <button class="blank"></button>
+      <button data-dir="w" title="前进">&#9650;</button>
+      <button class="blank"></button>
+      <button data-dir="a" title="左转">&#9664;</button>
+      <button data-dir="s" title="后退">&#9660;</button>
+      <button data-dir="d" title="右转">&#9654;</button>
+    </div>
+    <p style="margin-top:14px">
+      速度滑杆 <input id="speed" type="range" min="0.10" max="0.50" step="0.01" value="0.20" />
+      <span id="speedValue">0.20</span> m/s
+    </p>
+  </section>
+
+  <section>
+    <h2>日志</h2>
+    <div id="log"></div>
+  </section>
+</main>
+
+<footer>rosbridge: <span id="wsUrl">-</span> · 前端版本 v20261213-a</footer>
+
+<script src="js/rosbridge.js?v=20261213-a"></script>
+<script src="js/app.js?v=20261213-a"></script>
+</body>
+</html>

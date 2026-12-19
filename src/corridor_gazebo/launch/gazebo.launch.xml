@@ -1,0 +1,24 @@
+<launch>
+  <!-- Gazebo 场景启动（原 gazebo.launch.py 的 XML 版） -->
+  <arg name="gui" default="true"/>
+  <arg name="gpu_accel" default="true"/>
+
+  <!-- 让 Gazebo 通过 model:// 找到本包的 bulletin_01..04 模型 -->
+  <set_env name="GAZEBO_MODEL_PATH"
+           value="$(find-pkg-share corridor_gazebo)/models:$(env GAZEBO_MODEL_PATH '')"/>
+
+  <!-- WSLg: 强制 mesa 走 d3d12 驱动；软件渲染会使彩色/深度帧率远低于规格 -->
+  <group if="$(var gpu_accel)">
+    <set_env name="MESA_LOADER_DRIVER_OVERRIDE" value="d3d12"/>
+    <set_env name="GALLIUM_DRIVER" value="d3d12"/>
+    <set_env name="LIBGL_ALWAYS_SOFTWARE" value="0"/>
+    <set_env name="__GLX_VENDOR_LIBRARY_NAME" value="mesa"/>
+  </group>
+
+  <include file="$(find-pkg-share gazebo_ros)/launch/gazebo.launch.py">
+    <arg name="world" value="$(find-pkg-share corridor_gazebo)/worlds/corridor.world"/>
+    <arg name="verbose" value="false"/>
+    <arg name="params_file" value="$(find-pkg-share corridor_gazebo)/config/gazebo_ros_params.yaml"/>
+    <arg name="gui" value="$(var gui)"/>
+  </include>
+</launch>

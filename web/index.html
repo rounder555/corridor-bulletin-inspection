@@ -1,0 +1,196 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>校园走廊巡检监控 · Corridor Inspection Console</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+<div class="estop-banner" id="estop-banner">急停已生效 · 所有运动指令被丢弃，解除后需再点「停止」</div>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="logo">▣</div>
+    <div class="brand-text">
+      <h1>校园走廊巡检监控</h1>
+      <p>Corridor Inspection Console · 题目18</p>
+    </div>
+  </div>
+
+  <div class="top-stats">
+    <div class="chip" id="chip-source">MOCK</div>
+    <div class="chip" id="chip-link">本地模拟</div>
+    <div class="chip status" id="chip-status">待命</div>
+    <div class="chip clock" id="chip-clock">00:00</div>
+  </div>
+
+  <div class="controls">
+    <button class="btn primary" id="btn-run">开始巡检</button>
+    <button class="btn" id="btn-reset">重置</button>
+    <div class="seg" id="speed-seg">
+      <button class="seg-btn" data-speed="1">1×</button>
+      <button class="seg-btn active" data-speed="2">2×</button>
+      <button class="seg-btn" data-speed="4">4×</button>
+    </div>
+    <select class="sel" id="source-select">
+      <option value="mock">数据源：本地模拟</option>
+      <option value="rosbridge">数据源：ROS 2 / rosbridge</option>
+    </select>
+  </div>
+</header>
+
+<main class="layout">
+
+  <section class="panel panel-map">
+    <div class="panel-head">
+      <h2>校园地图 · 实时</h2>
+      <span class="tag" id="map-tag">俯视 · 20 m × 3 m</span>
+    </div>
+    <div class="canvas-wrap"><canvas id="map"></canvas></div>
+    <div class="legend">
+      <span><i class="dot robot"></i>机器人</span>
+      <span><i class="dot trail"></i>巡检轨迹</span>
+      <span><i class="dot scan"></i>雷达点云</span>
+      <span><i class="dot board"></i>公告栏</span>
+      <span><i class="dot ob"></i>静态障碍</span>
+      <span><i class="dot ped"></i>行人</span>
+      <span><i class="dot plan"></i>规划路径</span>
+      <span><i class="dot goal"></i>目标点</span>
+    </div>
+  </section>
+
+  <section class="panel panel-cam">
+    <div class="panel-head">
+      <h2>机器人视角</h2>
+      <div class="head-right">
+        <button class="cam-btn" id="cam-toggle" title="空格键等效">切换视角</button>
+        <span class="tag" id="cam-tag">CAM-01 · 第一人称 · 空格切换 / W↑ S↓</span>
+      </div>
+    </div>
+    <div class="canvas-wrap"><canvas id="cam"></canvas></div>
+    <div class="cam-foot">
+      <div><span>最近公告栏</span><b id="cam-nearest">—</b></div>
+      <div><span>估计距离</span><b id="cam-dist">—</b></div>
+      <div><span>识别状态</span><b id="cam-state">—</b></div>
+    </div>
+  </section>
+
+  <section class="metrics">
+    <div class="metric">
+      <span class="m-label">巡检里程</span>
+      <b class="m-value" id="m-mileage">0.0<i>m</i></b>
+      <span class="m-sub">累计行驶</span>
+    </div>
+    <div class="metric">
+      <span class="m-label">已识别公告</span>
+      <b class="m-value" id="m-found">0<i>/ 4</i></b>
+      <span class="m-sub">本条走廊</span>
+    </div>
+    <div class="metric">
+      <span class="m-label">平均置信度</span>
+      <b class="m-value" id="m-conf">—</b>
+      <span class="m-sub">识别结果均值</span>
+    </div>
+    <div class="metric">
+      <span class="m-label">最小障碍间距</span>
+      <b class="m-value" id="m-mindist">—</b>
+      <span class="m-sub">安全阈值 0.30 m</span>
+    </div>
+    <div class="metric">
+      <span class="m-label">当前速度</span>
+      <b class="m-value" id="m-speed">0.00<i>m/s</i></b>
+      <span class="m-sub">线速度</span>
+    </div>
+    <div class="metric">
+      <span class="m-label">巡检进度</span>
+      <b class="m-value" id="m-progress">0<i>%</i></b>
+      <span class="m-sub">按航点计</span>
+    </div>
+    <div class="metric">
+      <span class="m-label">导航目标</span>
+      <b class="m-value" id="m-nav">0<i>个</i></b>
+      <span class="m-sub" id="m-nav-sub">点图设点</span>
+    </div>
+  </section>
+
+  <section class="panel panel-control">
+    <div class="panel-head">
+      <h2>巡检控制 · 手动 / 急停</h2>
+      <span class="tag" id="ctl-state">未连接</span>
+    </div>
+    <div class="ctl-body">
+      <div class="ctl-group">
+        <button class="btn primary" id="ctl-start">开始巡检</button>
+        <button class="btn" id="ctl-pause">暂停</button>
+        <button class="btn" id="ctl-resume">继续</button>
+        <button class="btn" id="ctl-stop">停止</button>
+        <button class="btn" id="ctl-reset">重置</button>
+      </div>
+      <div class="ctl-group">
+        <button class="btn danger" id="ctl-estop">急停</button>
+        <button class="btn" id="ctl-estop-release">解除急停</button>
+      </div>
+      <div class="ctl-group">
+        <button class="btn" id="ctl-manual">进入手动</button>
+        <button class="btn" id="ctl-manual-exit">退出手动</button>
+      </div>
+      <div class="ctl-group dpad">
+        <button class="btn" data-dir="w" title="前进">▲</button>
+        <button class="btn" data-dir="a" title="左转">◀</button>
+        <button class="btn" data-dir="s" title="后退">▼</button>
+        <button class="btn" data-dir="d" title="右转">▶</button>
+      </div>
+      <div class="ctl-group">
+        <span class="hint">限速</span>
+        <input type="range" id="ctl-speed" min="0.10" max="0.50" step="0.01" value="0.20">
+        <b class="mono" id="ctl-speed-val">0.20</b>
+        <span class="hint">m/s</span>
+      </div>
+      <div class="ctl-group">
+        <button class="btn" id="nav-clear">清空路径点</button>
+        <span class="hint">在左侧地图上单击即可设置目标点（可连续加点，点「开始巡检」后逐个到达）。</span>
+      </div>
+      <div class="ctl-group">
+        <span class="hint" id="ctl-hint">切到「ROS 2 / rosbridge」后可用；进入手动后按方向键/鼠标按住方向键行走。</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel panel-results">
+    <div class="panel-head">
+      <h2>巡检结果</h2>
+      <span class="tag" id="res-count">0 / 4</span>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>编号</th><th>公告内容</th><th>置信度</th><th>世界坐标</th><th>状态</th><th>时间</th></tr>
+        </thead>
+        <tbody id="res-body">
+          <tr class="empty"><td colspan="6">尚未开始巡检</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel panel-log">
+    <div class="panel-head"><h2>巡检日志</h2><span class="tag" id="log-count">0</span></div>
+    <ul class="log" id="log-list"><li class="empty">等待开始</li></ul>
+  </section>
+
+</main>
+
+<script src="js/config.js?v=20261218c"></script>
+<script src="js/world.js?v=20261218c"></script>
+<script src="js/sim.js?v=20261218c"></script>
+<script src="js/render-map.js?v=20261218c"></script>
+<script src="js/render-cam.js?v=20261218c"></script>
+<script src="js/rosbridge.js?v=20261218c"></script>
+<script src="js/app.js?v=20261218c"></script>
+</body>
+</html>
+

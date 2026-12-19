@@ -1,0 +1,60 @@
+average rate: 11.887
+	min: 0.084s max: 0.085s std dev: 0.00023s window: 13
+average rate: 11.886
+	min: 0.084s max: 0.085s std dev: 0.00022s window: 25
+average rate: 11.885
+	min: 0.084s max: 0.085s std dev: 0.00028s window: 37
+average rate: 11.885
+	min: 0.084s max: 0.085s std dev: 0.00029s window: 49
+average rate: 11.887
+	min: 0.083s max: 0.085s std dev: 0.00029s window: 61
+average rate: 11.887
+	min: 0.083s max: 0.085s std dev: 0.00028s window: 73
+average rate: 11.887
+	min: 0.083s max: 0.085s std dev: 0.00027s window: 85
+average rate: 11.888
+	min: 0.083s max: 0.085s std dev: 0.00027s window: 97
+average rate: 11.887
+	min: 0.083s max: 0.085s std dev: 0.00028s window: 109
+average rate: 11.886
+	min: 0.083s max: 0.085s std dev: 0.00028s window: 121
+average rate: 11.886
+	min: 0.083s max: 0.085s std dev: 0.00029s window: 133
+average rate: 11.886
+	min: 0.083s max: 0.085s std dev: 0.00029s window: 145
+average rate: 11.886
+	min: 0.083s max: 0.085s std dev: 0.00028s window: 157
+average rate: 11.886
+	min: 0.083s max: 0.085s std dev: 0.00028s window: 169
+average rate: 11.886
+	min: 0.083s max: 0.085s std dev: 0.00028s window: 181
+average rate: 11.887
+	min: 0.083s max: 0.085s std dev: 0.00028s window: 193
+average rate: 11.887
+	min: 0.083s max: 0.085s std dev: 0.00028s window: 205
+average rate: 11.887
+	min: 0.083s max: 0.085s std dev: 0.00029s window: 217
+average rate: 11.888
+	min: 0.083s max: 0.085s std dev: 0.00029s window: 229
+average rate: 11.888
+	min: 0.083s max: 0.085s std dev: 0.00029s window: 241
+average rate: 11.888
+	min: 0.083s max: 0.085s std dev: 0.00028s window: 253
+average rate: 11.888
+	min: 0.083s max: 0.085s std dev: 0.00028s window: 265
+average rate: 11.888
+	min: 0.083s max: 0.085s std dev: 0.00028s window: 277
+average rate: 11.888
+	min: 0.083s max: 0.085s std dev: 0.00028s window: 289
+average rate: 11.888
+	min: 0.083s max: 0.085s std dev: 0.00028s window: 301
+average rate: 11.888
+	min: 0.083s max: 0.085s std dev: 0.00028s window: 313
+average rate: 11.888
+	min: 0.083s max: 0.085s std dev: 0.00028s window: 325
+average rate: 11.888
+	min: 0.083s max: 0.085s std dev: 0.00028s window: 337
+average rate: 11.888
+	min: 0.083s max: 0.085s std dev: 0.00028s window: 349
+average rate: 11.888
+	min: 0.083s max: 0.085s std dev: 0.00028s window: 361

@@ -1,0 +1,18 @@
+== /cmd_vel 发布者 ==
+Type: geometry_msgs/msg/Twist
+Publisher count: 1
+Subscription count: 1
+
+== /patrol/cmd_vel ==
+Type: geometry_msgs/msg/Twist
+Publisher count: 5
+Subscription count: 1
+
+== nav_run7.log 中的 ERROR ==
+[bt_navigator-18] [ERROR] [1797236977.785440745] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+
+== 生命周期 ==
+active [3]
+active [3]
+active [3]
+active [3]

@@ -1,0 +1,48 @@
+======================================================================
+1) AC-10  ros2 node info /corridor_patrol
+======================================================================
+/corridor_patrol
+  Subscribers:
+    /clock: rosgraph_msgs/msg/Clock
+    /inspection/enabled: std_msgs/msg/Bool
+    /inspection/state: corridor_interfaces/msg/InspectionState
+    /odom: nav_msgs/msg/Odometry
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /scan: sensor_msgs/msg/LaserScan
+  Publishers:
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /patrol/blocked: std_msgs/msg/Bool
+    /patrol/cmd_vel: geometry_msgs/msg/Twist
+    /rosout: rcl_interfaces/msg/Log
+  Service Servers:
+    /corridor_patrol/describe_parameters: rcl_interfaces/srv/DescribeParameters
+    /corridor_patrol/get_parameter_types: rcl_interfaces/srv/GetParameterTypes
+    /corridor_patrol/get_parameters: rcl_interfaces/srv/GetParameters
+    /corridor_patrol/list_parameters: rcl_interfaces/srv/ListParameters
+    /corridor_patrol/set_parameters: rcl_interfaces/srv/SetParameters
+    /corridor_patrol/set_parameters_atomically: rcl_interfaces/srv/SetParametersAtomically
+  Service Clients:
+
+  Action Servers:
+
+  Action Clients:
+
+
+AC-10 判定：订阅/发布中出现 /camera/* 的行数 = 0（应为 0）
+======================================================================
+2) AC-8  /scan 与 /odom 实测频率（10 s）
+======================================================================
+/scan = 11.82 Hz（≥9）  /odom = 97.67 Hz（≥20）
+======================================================================
+3) AC-8  一轮巡检：4 个停靠点 + 识别输出
+======================================================================
+START accepted=True state=1 msg=
+  停靠 bulletin_01 于 (-6.60,-0.50)，t=5.6 s
+  停靠 bulletin_03 于 (-2.60,0.57)，t=35.4 s
+  急停 accepted=True；/cmd_vel 归零耗时 = 0.00 s（≤0.5）
+  急停前线速 0.17 m/s
+  停靠 bulletin_02 于 (1.40,-0.51)，t=121.4 s
+  停靠 bulletin_04 于 (5.45,0.27)，t=152.7 s
+识别输出 /perception/notice_detections 共 4038 条；candidate_type 计数 {1: 323, 2: 3364}（1=公告栏）
+到达停靠点 4/4: ['bulletin_01', 'bulletin_02', 'bulletin_03', 'bulletin_04']
+最终位置 (5.46, 0.28)

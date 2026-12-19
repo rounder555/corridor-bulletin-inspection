@@ -1,0 +1,446 @@
+[patrol_node-14] [INFO] [1797339420.553530716] [corridor_patrol]: 巡检节点就绪：5 个目标点，速度 0.30 m/s，停靠 3.0 s；避让 safety=0.30 m slow=1.60 m 扇区=120° 车道限位=1.05 m 制动提前=0.40 s 阻塞宽度=0.88 m
+[patrol_node-14] [INFO] [1797339428.508849566] [corridor_patrol]: 收到 /inspection/enabled=true，开始/继续巡检（目标 1）
+[patrol_node-14] [INFO] [1797339428.553640055] [corridor_patrol]: NAV x=-8.00 y=-0.00 yaw=-0.00 lane=-0.51 commit=0 阻挡距=inf 段=1 扇区=3.76 宽度=2.04 v=0.15 w=-0.80
+[patrol_node-14] [INFO] [1797339429.553560146] [corridor_patrol]: NAV x=-7.85 y=-0.05 yaw=-0.52 lane=-0.51 commit=0 阻挡距=inf 段=0 扇区=3.59 宽度=2.64 v=0.19 w=-0.23
+[patrol_node-14] [INFO] [1797339430.553604136] [corridor_patrol]: NAV x=-7.61 y=-0.21 yaw=-0.56 lane=-0.51 commit=0 阻挡距=inf 段=0 扇区=3.37 宽度=2.64 v=0.30 w=0.13
+[patrol_node-14] [INFO] [1797339431.553574281] [corridor_patrol]: NAV x=-7.34 y=-0.34 yaw=-0.40 lane=-0.51 commit=0 阻挡距=inf 段=0 扇区=3.11 宽度=2.64 v=0.30 w=0.20
+[patrol_node-14] [INFO] [1797339432.553703069] [corridor_patrol]: NAV x=-7.06 y=-0.43 yaw=-0.23 lane=-0.51 commit=0 阻挡距=inf 段=0 扇区=2.83 宽度=2.64 v=0.30 w=0.16
+[patrol_node-14] [INFO] [1797339433.553598162] [corridor_patrol]: NAV x=-6.77 y=-0.48 yaw=-0.11 lane=-0.51 commit=0 阻挡距=inf 段=2 扇区=2.50 宽度=2.64 v=0.30 w=0.09
+[patrol_node-14] [INFO] [1797339434.603625650] [corridor_patrol]: NAV x=-6.45 y=-0.50 yaw=-0.04 lane=-0.51 commit=0 阻挡距=inf 段=2 扇区=2.19 宽度=2.64 v=0.30 w=0.04
+[patrol_node-14] [WARN] [1797339435.453619993] [corridor_patrol]: 前方障碍簇 y[-1.25,-0.69]（最近 2.00 m）→ 锁定左让位车道 y=-0.18（两侧余量 +2.01/+0.07）
+[patrol_node-14] [INFO] [1797339435.603605534] [corridor_patrol]: NAV x=-6.16 y=-0.51 yaw=0.05 lane=-0.18 commit=1 阻挡距=1.96 段=2 扇区=1.91 宽度=2.02 v=0.29 w=0.44
+[patrol_node-14] [INFO] [1797339435.653622371] [corridor_patrol]: 到达 bulletin_01（x=-6.14 y=-0.51，残差 0.141 m），开始对准板面
+[patrol_node-14] [INFO] [1797339438.553545597] [corridor_patrol]: 已对准 bulletin_01（yaw 残差 0.095 rad），停靠 3.0 s
+[patrol_node-14] [INFO] [1797339441.553685161] [corridor_patrol]: 前往下一目标 bulletin_03
+[patrol_node-14] [INFO] [1797339441.603600475] [corridor_patrol]: NAV x=-6.13 y=-0.51 yaw=1.48 lane=-0.18 commit=1 阻挡距=inf 段=2 扇区=2.12 宽度=2.64 v=0.00 w=-0.80
+[patrol_node-14] [WARN] [1797339441.903600447] [corridor_patrol]: 让位车道 y=-0.18 被新出现的障碍挡住（余量 < 0.35 m）→ 换到另一侧
+[patrol_node-14] [WARN] [1797339441.953615445] [corridor_patrol]: 前方障碍簇 y[-1.27,+0.19]（最近 2.00 m）→ 锁定右让位车道 y=-1.05（两侧余量 +1.13/+0.05）
+[patrol_node-14] [INFO] [1797339442.653611135] [corridor_patrol]: NAV x=-6.12 y=-0.48 yaw=0.73 lane=-1.05 commit=1 阻挡距=1.99 段=2 扇区=1.87 宽度=1.12 v=0.00 w=-0.80
+[patrol_node-14] [WARN] [1797339443.003611437] [corridor_patrol]: 让位车道 y=-1.05 被新出现的障碍挡住（余量 < 0.35 m）→ 换到另一侧
+[patrol_node-14] [WARN] [1797339443.053632893] [corridor_patrol]: 前方障碍簇 y[-1.30,+0.18]（最近 2.00 m）→ 锁定左让位车道 y=+0.69（两侧余量 +1.14/+0.02）
+[patrol_node-14] [INFO] [1797339443.653642775] [corridor_patrol]: NAV x=-6.02 y=-0.41 yaw=0.71 lane=0.69 commit=1 阻挡距=1.89 段=2 扇区=1.79 宽度=1.13 v=0.19 w=0.23
+[patrol_node-14] [INFO] [1797339444.653569487] [corridor_patrol]: NAV x=-5.88 y=-0.28 yaw=0.79 lane=0.69 commit=1 阻挡距=1.76 段=2 扇区=1.67 宽度=1.11 v=0.19 w=-0.01
+[patrol_node-14] [INFO] [1797339445.653593250] [corridor_patrol]: NAV x=-5.74 y=-0.14 yaw=0.76 lane=0.69 commit=1 阻挡距=1.64 段=2 扇区=1.52 宽度=1.11 v=0.18 w=-0.04
+[patrol_node-14] [INFO] [1797339446.653591657] [corridor_patrol]: NAV x=-5.66 y=-0.06 yaw=0.73 lane=0.69 commit=1 阻挡距=1.54 段=2 扇区=1.41 宽度=1.12 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339447.653549555] [corridor_patrol]: NAV x=-5.58 y=0.00 yaw=0.71 lane=0.69 commit=1 阻挡距=1.47 段=2 扇区=1.34 宽度=1.09 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339448.653572555] [corridor_patrol]: NAV x=-5.51 y=0.06 yaw=0.68 lane=0.69 commit=1 阻挡距=1.39 段=2 扇区=1.26 宽度=1.10 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339449.653604398] [corridor_patrol]: NAV x=-5.43 y=0.13 yaw=0.66 lane=0.69 commit=1 阻挡距=1.31 段=2 扇区=1.19 宽度=1.09 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339450.703600170] [corridor_patrol]: NAV x=-5.34 y=0.19 yaw=0.63 lane=0.69 commit=1 阻挡距=1.22 段=2 扇区=1.11 宽度=1.11 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339451.703584676] [corridor_patrol]: NAV x=-5.26 y=0.25 yaw=0.60 lane=0.69 commit=1 阻挡距=1.14 段=2 扇区=1.04 宽度=1.10 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339452.703603363] [corridor_patrol]: NAV x=-5.18 y=0.30 yaw=0.57 lane=0.69 commit=1 阻挡距=1.07 段=2 扇区=0.98 宽度=1.10 v=0.10 w=-0.02
+[patrol_node-14] [INFO] [1797339453.703589368] [corridor_patrol]: NAV x=-5.09 y=0.36 yaw=0.54 lane=0.69 commit=1 阻挡距=0.97 段=2 扇区=0.90 宽度=1.09 v=0.10 w=-0.02
+[patrol_node-14] [INFO] [1797339454.703573812] [corridor_patrol]: NAV x=-5.01 y=0.41 yaw=0.51 lane=0.69 commit=1 阻挡距=0.88 段=2 扇区=0.83 宽度=1.08 v=0.10 w=-0.02
+[patrol_node-14] [INFO] [1797339455.703562590] [corridor_patrol]: NAV x=-4.91 y=0.46 yaw=0.48 lane=0.69 commit=1 阻挡距=0.80 段=2 扇区=0.76 宽度=1.09 v=0.13 w=-0.03
+[patrol_node-14] [INFO] [1797339456.703551888] [corridor_patrol]: NAV x=-4.79 y=0.52 yaw=0.44 lane=0.69 commit=1 阻挡距=0.67 段=2 扇区=0.70 宽度=1.09 v=0.13 w=-0.06
+[patrol_node-14] [INFO] [1797339457.703582072] [corridor_patrol]: NAV x=-4.67 y=0.57 yaw=0.38 lane=0.69 commit=1 阻挡距=0.56 段=2 扇区=0.65 宽度=1.09 v=0.13 w=-0.09
+[patrol_node-14] [INFO] [1797339458.753596103] [corridor_patrol]: NAV x=-4.53 y=0.62 yaw=0.27 lane=0.69 commit=1 阻挡距=0.42 段=2 扇区=0.61 宽度=1.09 v=0.13 w=-0.11
+[patrol_node-14] [INFO] [1797339459.753593431] [corridor_patrol]: NAV x=-4.40 y=0.65 yaw=0.18 lane=0.69 commit=1 阻挡距=0.29 段=2 扇区=inf 宽度=1.08 v=0.30 w=-0.10
+[patrol_node-14] [INFO] [1797339460.753587093] [corridor_patrol]: NAV x=-4.10 y=0.69 yaw=0.07 lane=0.69 commit=1 阻挡距=0.03 段=1 扇区=7.82 宽度=1.27 v=0.30 w=-0.10
+[patrol_node-14] [INFO] [1797339461.753591806] [corridor_patrol]: NAV x=-3.80 y=0.70 yaw=0.00 lane=0.69 commit=1 阻挡距=inf 段=0 扇区=7.53 宽度=2.64 v=0.30 w=-0.04
+[patrol_node-14] [INFO] [1797339462.753593794] [corridor_patrol]: NAV x=-3.50 y=0.69 yaw=-0.01 lane=0.69 commit=1 阻挡距=inf 段=0 扇区=7.22 宽度=2.64 v=0.30 w=-0.00
+[patrol_node-14] [INFO] [1797339462.953588543] [corridor_patrol]: 已越过障碍，回到航点车道 y=+0.51
+[patrol_node-14] [INFO] [1797339464.103574127] [corridor_patrol]: NAV x=-3.20 y=0.66 yaw=-0.20 lane=0.51 commit=0 阻挡距=inf 段=0 扇区=6.94 宽度=2.64 v=0.30 w=-0.07
+[patrol_node-14] [INFO] [1797339465.103558770] [corridor_patrol]: NAV x=-2.91 y=0.60 yaw=-0.19 lane=0.51 commit=0 阻挡距=inf 段=0 扇区=6.60 宽度=2.64 v=0.30 w=0.07
+[patrol_node-14] [INFO] [1797339466.103578933] [corridor_patrol]: NAV x=-2.62 y=0.55 yaw=-0.12 lane=0.51 commit=0 阻挡距=inf 段=0 扇区=6.34 宽度=2.64 v=0.30 w=0.08
+[patrol_node-14] [INFO] [1797339467.103614505] [corridor_patrol]: NAV x=-2.32 y=0.53 yaw=-0.06 lane=0.51 commit=0 阻挡距=inf 段=0 扇区=6.04 宽度=2.64 v=0.30 w=0.05
+[patrol_node-14] [INFO] [1797339467.703590934] [corridor_patrol]: 到达 bulletin_03（x=-2.14 y=0.52，残差 0.139 m），开始对准板面
+[patrol_node-14] [INFO] [1797339470.753598012] [corridor_patrol]: 已对准 bulletin_03（yaw 残差 -0.093 rad），停靠 3.0 s
+[patrol_node-14] [INFO] [1797339473.753608189] [corridor_patrol]: 前往下一目标 bulletin_02
+[patrol_node-14] [INFO] [1797339473.803564665] [corridor_patrol]: NAV x=-2.12 y=0.52 yaw=-1.48 lane=-0.51 commit=0 阻挡距=inf 段=2 扇区=2.11 宽度=2.64 v=0.18 w=0.69
+[patrol_node-14] [INFO] [1797339474.803605692] [corridor_patrol]: NAV x=-2.06 y=0.35 yaw=-1.11 lane=-0.51 commit=0 阻挡距=inf 段=1 扇区=5.86 宽度=2.64 v=0.19 w=0.23
+[patrol_node-14] [INFO] [1797339475.803496356] [corridor_patrol]: NAV x=-1.96 y=0.18 yaw=-0.95 lane=-0.51 commit=0 阻挡距=inf 段=0 扇区=5.72 宽度=2.64 v=0.19 w=0.14
+[patrol_node-14] [INFO] [1797339476.803619599] [corridor_patrol]: NAV x=-1.84 y=0.03 yaw=-0.82 lane=-0.51 commit=0 阻挡距=inf 段=0 扇区=5.62 宽度=2.64 v=0.19 w=0.14
+[patrol_node-14] [INFO] [1797339477.803614729] [corridor_patrol]: NAV x=-1.68 y=-0.12 yaw=-0.69 lane=-0.51 commit=0 阻挡距=inf 段=0 扇区=5.46 宽度=2.64 v=0.30 w=0.18
+[patrol_node-14] [INFO] [1797339478.803593478] [corridor_patrol]: NAV x=-1.43 y=-0.29 yaw=-0.50 lane=-0.51 commit=0 阻挡距=inf 段=0 扇区=5.21 宽度=2.64 v=0.30 w=0.23
+[patrol_node-14] [INFO] [1797339479.803567572] [corridor_patrol]: NAV x=-1.16 y=-0.40 yaw=-0.30 lane=-0.51 commit=0 阻挡距=inf 段=0 扇区=4.95 宽度=2.64 v=0.30 w=0.19
+[patrol_node-14] [INFO] [1797339480.803579300] [corridor_patrol]: NAV x=-0.87 y=-0.47 yaw=-0.15 lane=-0.51 commit=0 阻挡距=inf 段=0 扇区=4.68 宽度=2.64 v=0.30 w=0.12
+[patrol_node-14] [INFO] [1797339481.803578842] [corridor_patrol]: NAV x=-0.57 y=-0.50 yaw=-0.06 lane=-0.51 commit=0 阻挡距=inf 段=0 扇区=4.36 宽度=2.64 v=0.30 w=0.06
+[patrol_node-14] [INFO] [1797339482.803579533] [corridor_patrol]: NAV x=-0.27 y=-0.51 yaw=-0.02 lane=-0.51 commit=0 阻挡距=inf 段=0 扇区=4.08 宽度=2.64 v=0.30 w=0.03
+[patrol_node-14] [INFO] [1797339483.853592124] [corridor_patrol]: NAV x=0.04 y=-0.51 yaw=-0.00 lane=-0.51 commit=0 阻挡距=inf 段=0 扇区=3.77 宽度=2.64 v=0.30 w=0.01
+[patrol_node-14] [INFO] [1797339484.853601419] [corridor_patrol]: NAV x=0.34 y=-0.51 yaw=-0.00 lane=-0.51 commit=0 阻挡距=inf 段=0 扇区=3.47 宽度=2.64 v=0.30 w=0.01
+[patrol_node-14] [INFO] [1797339485.853614426] [corridor_patrol]: NAV x=0.64 y=-0.51 yaw=-0.00 lane=-0.51 commit=0 阻挡距=inf 段=0 扇区=3.16 宽度=2.64 v=0.30 w=0.02
+[patrol_node-14] [INFO] [1797339486.853609637] [corridor_patrol]: NAV x=0.94 y=-0.51 yaw=-0.00 lane=-0.51 commit=0 阻挡距=inf 段=0 扇区=2.87 宽度=2.64 v=0.30 w=0.02
+[patrol_node-14] [INFO] [1797339487.853581525] [corridor_patrol]: NAV x=1.24 y=-0.52 yaw=-0.00 lane=-0.51 commit=0 阻挡距=inf 段=1 扇区=2.57 宽度=2.64 v=0.30 w=0.02
+[patrol_node-14] [INFO] [1797339488.853593250] [corridor_patrol]: NAV x=1.54 y=-0.52 yaw=0.00 lane=-0.51 commit=0 阻挡距=inf 段=2 扇区=2.27 宽度=2.64 v=0.30 w=0.01
+[patrol_node-14] [INFO] [1797339489.853595148] [corridor_patrol]: NAV x=1.84 y=-0.52 yaw=0.00 lane=-0.51 commit=0 阻挡距=inf 段=2 扇区=1.97 宽度=2.00 v=0.30 w=0.01
+[patrol_node-14] [INFO] [1797339489.903634250] [corridor_patrol]: 到达 bulletin_02（x=1.85 y=-0.52，残差 0.145 m），开始对准板面
+[patrol_node-14] [INFO] [1797339493.003605499] [corridor_patrol]: 已对准 bulletin_02（yaw 残差 0.096 rad），停靠 3.0 s
+[patrol_node-14] [INFO] [1797339496.003623699] [corridor_patrol]: 前往下一目标 bulletin_04
+[patrol_node-14] [WARN] [1797339496.053557326] [corridor_patrol]: 前方障碍簇 y[+0.70,+1.24]（最近 1.94 m）→ 锁定右让位车道 y=+0.19（两侧余量 +0.08/+2.02）
+[patrol_node-14] [INFO] [1797339496.053628983] [corridor_patrol]: NAV x=1.87 y=-0.51 yaw=1.45 lane=0.19 commit=1 阻挡距=1.94 段=2 扇区=2.29 宽度=2.02 v=0.13 w=-0.80
+[patrol_node-14] [INFO] [1797339497.053563949] [corridor_patrol]: NAV x=1.95 y=-0.38 yaw=0.80 lane=0.19 commit=1 阻挡距=1.87 段=2 扇区=1.86 宽度=1.12 v=0.19 w=-0.44
+[patrol_node-14] [WARN] [1797339497.103485697] [corridor_patrol]: 让位车道 y=+0.19 被新出现的障碍挡住（余量 < 0.35 m）→ 换到另一侧
+[patrol_node-14] [WARN] [1797339497.153562111] [corridor_patrol]: 前方障碍簇 y[-0.22,+1.21]（最近 1.86 m）→ 锁定左让位车道 y=+1.05（两侧余量 +0.11/+1.10）
+[patrol_node-14] [INFO] [1797339498.053594081] [corridor_patrol]: NAV x=2.07 y=-0.23 yaw=0.90 lane=1.05 commit=1 阻挡距=1.73 段=2 扇区=1.71 宽度=1.09 v=0.19 w=0.03
+[patrol_node-14] [WARN] [1797339498.203577825] [corridor_patrol]: 让位车道 y=+1.05 被新出现的障碍挡住（余量 < 0.35 m）→ 换到另一侧
+[patrol_node-14] [WARN] [1797339498.253598291] [corridor_patrol]: 前方障碍簇 y[-0.23,+1.18]（最近 1.73 m）→ 锁定右让位车道 y=-0.74（两侧余量 +0.14/+1.09）
+[patrol_node-14] [INFO] [1797339499.053631258] [corridor_patrol]: NAV x=2.12 y=-0.19 yaw=0.35 lane=-0.74 commit=1 阻挡距=1.69 段=2 扇区=1.65 宽度=1.10 v=0.13 w=-0.80
+[patrol_node-14] [INFO] [1797339500.053640100] [corridor_patrol]: NAV x=2.25 y=-0.18 yaw=-0.30 lane=-0.74 commit=1 阻挡距=1.55 段=2 扇区=1.51 宽度=1.10 v=0.10 w=-0.36
+[patrol_node-14] [INFO] [1797339501.053595593] [corridor_patrol]: NAV x=2.34 y=-0.22 yaw=-0.48 lane=-0.74 commit=1 阻挡距=1.46 段=2 扇区=1.43 宽度=1.09 v=0.10 w=-0.06
+[patrol_node-14] [INFO] [1797339502.053619793] [corridor_patrol]: NAV x=2.43 y=-0.27 yaw=-0.50 lane=-0.74 commit=1 阻挡距=1.38 段=2 扇区=1.36 宽度=1.10 v=0.10 w=0.00
+[patrol_node-14] [INFO] [1797339503.053616051] [corridor_patrol]: NAV x=2.52 y=-0.32 yaw=-0.49 lane=-0.74 commit=1 阻挡距=1.30 段=2 扇区=1.27 宽度=1.09 v=0.10 w=0.02
+[patrol_node-14] [INFO] [1797339504.053602209] [corridor_patrol]: NAV x=2.61 y=-0.37 yaw=-0.48 lane=-0.74 commit=1 阻挡距=1.21 段=2 扇区=1.20 宽度=1.09 v=0.10 w=0.02
+[patrol_node-14] [INFO] [1797339505.053558271] [corridor_patrol]: NAV x=2.70 y=-0.41 yaw=-0.46 lane=-0.74 commit=1 阻挡距=1.11 段=2 扇区=1.13 宽度=1.09 v=0.10 w=0.02
+[patrol_node-14] [INFO] [1797339506.053588030] [corridor_patrol]: NAV x=2.79 y=-0.45 yaw=-0.43 lane=-0.74 commit=1 阻挡距=1.03 段=2 扇区=1.05 宽度=1.09 v=0.10 w=0.03
+[patrol_node-14] [INFO] [1797339507.103597085] [corridor_patrol]: NAV x=2.88 y=-0.50 yaw=-0.41 lane=-0.74 commit=1 阻挡距=0.93 段=2 扇区=0.98 宽度=1.09 v=0.16 w=0.04
+[patrol_node-14] [INFO] [1797339508.103591475] [corridor_patrol]: NAV x=3.02 y=-0.55 yaw=-0.37 lane=-0.74 commit=1 阻挡距=0.81 段=2 扇区=0.88 宽度=1.09 v=0.13 w=0.04
+[patrol_node-14] [INFO] [1797339509.103591834] [corridor_patrol]: NAV x=3.15 y=-0.60 yaw=-0.33 lane=-0.74 commit=1 阻挡距=0.67 段=2 扇区=0.79 宽度=1.09 v=0.13 w=0.05
+[patrol_node-14] [INFO] [1797339510.103592888] [corridor_patrol]: NAV x=3.27 y=-0.64 yaw=-0.29 lane=-0.74 commit=1 阻挡距=0.54 段=2 扇区=0.71 宽度=1.08 v=0.13 w=0.05
+[patrol_node-14] [INFO] [1797339511.103573552] [corridor_patrol]: NAV x=3.40 y=-0.68 yaw=-0.24 lane=-0.74 commit=1 阻挡距=0.42 段=2 扇区=0.67 宽度=1.08 v=0.13 w=0.07
+[patrol_node-14] [INFO] [1797339512.103584050] [corridor_patrol]: NAV x=3.54 y=-0.70 yaw=-0.17 lane=-0.74 commit=1 阻挡距=0.29 段=2 扇区=0.65 宽度=1.09 v=0.13 w=0.08
+[patrol_node-14] [INFO] [1797339513.103558426] [corridor_patrol]: NAV x=3.78 y=-0.74 yaw=-0.09 lane=-0.74 commit=1 阻挡距=0.12 段=2 扇区=3.96 宽度=1.08 v=0.30 w=0.11
+[patrol_node-14] [INFO] [1797339514.103564575] [corridor_patrol]: NAV x=4.08 y=-0.75 yaw=-0.01 lane=-0.74 commit=1 阻挡距=0.00 段=1 扇区=3.66 宽度=1.24 v=0.30 w=0.05
+[patrol_node-14] [INFO] [1797339515.103577152] [corridor_patrol]: NAV x=4.37 y=-0.75 yaw=0.02 lane=-0.74 commit=1 阻挡距=inf 段=0 扇区=3.37 宽度=2.64 v=0.30 w=0.00
+[patrol_node-14] [INFO] [1797339515.953600174] [corridor_patrol]: 已越过障碍，回到航点车道 y=+0.51
+[patrol_node-14] [INFO] [1797339516.153608256] [corridor_patrol]: NAV x=4.65 y=-0.74 yaw=0.09 lane=0.51 commit=0 阻挡距=inf 段=0 扇区=3.09 宽度=2.64 v=0.00 w=0.80
+[patrol_node-14] [INFO] [1797339517.153619364] [corridor_patrol]: NAV x=4.74 y=-0.68 yaw=0.84 lane=0.51 commit=0 阻挡距=inf 段=2 扇区=2.98 宽度=2.64 v=0.18 w=0.60
+[patrol_node-14] [INFO] [1797339518.153600753] [corridor_patrol]: NAV x=4.83 y=-0.53 yaw=1.12 lane=0.51 commit=0 阻挡距=inf 段=2 扇区=1.42 宽度=2.64 v=0.17 w=0.07
+[patrol_node-14] [INFO] [1797339519.153598768] [corridor_patrol]: NAV x=4.90 y=-0.38 yaw=1.12 lane=0.51 commit=0 阻挡距=inf 段=2 扇区=1.34 宽度=2.64 v=0.16 w=-0.05
+[patrol_node-14] [INFO] [1797339520.153597240] [corridor_patrol]: NAV x=4.98 y=-0.24 yaw=1.06 lane=0.51 commit=0 阻挡距=inf 段=1 扇区=4.90 宽度=2.64 v=0.19 w=-0.10
+[patrol_node-14] [INFO] [1797339521.153552817] [corridor_patrol]: NAV x=5.08 y=-0.08 yaw=0.95 lane=0.51 commit=0 阻挡距=inf 段=1 扇区=4.78 宽度=2.64 v=0.19 w=-0.14
+[patrol_node-14] [INFO] [1797339522.153542451] [corridor_patrol]: NAV x=5.20 y=0.07 yaw=0.80 lane=0.51 commit=0 阻挡距=inf 段=1 扇区=4.66 宽度=2.64 v=0.30 w=-0.17
+[patrol_node-14] [INFO] [1797339523.153571156] [corridor_patrol]: NAV x=5.43 y=0.26 yaw=0.59 lane=0.51 commit=0 阻挡距=inf 段=1 扇区=2.60 宽度=2.13 v=0.30 w=-0.27
+[patrol_node-14] [INFO] [1797339524.153575864] [corridor_patrol]: NAV x=5.69 y=0.39 yaw=0.34 lane=0.51 commit=0 阻挡距=inf 段=1 扇区=2.42 宽度=2.64 v=0.30 w=-0.22
+[patrol_node-14] [INFO] [1797339524.753551348] [corridor_patrol]: 到达 bulletin_04（x=5.87 y=0.44，残差 0.150 m），开始对准板面
+[patrol_node-14] [INFO] [1797339528.253593286] [corridor_patrol]: 已对准 bulletin_04（yaw 残差 -0.100 rad），停靠 3.0 s
+[patrol_node-14] [INFO] [1797339531.253685780] [corridor_patrol]: 前往下一目标 start
+[patrol_node-14] [WARN] [1797339531.303606518] [corridor_patrol]: 前方障碍簇 y[-0.18,+0.22]（最近 1.77 m）→ 锁定左让位车道 y=+0.73（两侧余量 +1.10/+1.14）
+[patrol_node-14] [INFO] [1797339531.303691329] [corridor_patrol]: NAV x=5.89 y=0.44 yaw=-1.48 lane=0.73 commit=1 阻挡距=1.77 段=2 扇区=2.27 宽度=1.14 v=0.00 w=-0.80
+[patrol_node-14] [INFO] [1797339532.303600777] [corridor_patrol]: NAV x=5.89 y=0.44 yaw=-2.25 lane=0.73 commit=1 阻挡距=1.76 段=3 扇区=1.68 宽度=1.13 v=0.00 w=-0.80
+[patrol_node-14] [WARN] [1797339532.353626112] [corridor_patrol]: 让位车道 y=+0.73 被新出现的障碍挡住（余量 < 0.35 m）→ 换到另一侧
+[patrol_node-14] [WARN] [1797339532.403597995] [corridor_patrol]: 前方障碍簇 y[-0.22,+1.24]（最近 1.78 m）→ 锁定右让位车道 y=-0.73（两侧余量 +0.08/+1.10）
+[patrol_node-14] [INFO] [1797339533.353645357] [corridor_patrol]: NAV x=5.76 y=0.31 yaw=-2.31 lane=-0.73 commit=1 阻挡距=1.64 段=2 扇区=1.54 宽度=1.13 v=0.19 w=0.00
+[patrol_node-14] [INFO] [1797339534.353638452] [corridor_patrol]: NAV x=5.67 y=0.21 yaw=-2.32 lane=-0.73 commit=1 阻挡距=1.56 段=2 扇区=1.44 宽度=1.12 v=0.10 w=-0.02
+[patrol_node-14] [INFO] [1797339535.353590504] [corridor_patrol]: NAV x=5.60 y=0.14 yaw=-2.34 lane=-0.73 commit=1 阻挡距=1.48 段=2 扇区=1.36 宽度=1.11 v=0.10 w=-0.02
+[patrol_node-14] [INFO] [1797339536.353607504] [corridor_patrol]: NAV x=5.53 y=0.07 yaw=-2.36 lane=-0.73 commit=1 阻挡距=1.41 段=2 扇区=1.29 宽度=1.11 v=0.10 w=-0.02
+[patrol_node-14] [INFO] [1797339537.353596050] [corridor_patrol]: NAV x=5.46 y=-0.00 yaw=-2.38 lane=-0.73 commit=1 阻挡距=1.34 段=2 扇区=1.21 宽度=1.10 v=0.10 w=-0.02
+[patrol_node-14] [INFO] [1797339538.353574026] [corridor_patrol]: NAV x=5.39 y=-0.07 yaw=-2.40 lane=-0.73 commit=1 阻挡距=1.26 段=2 扇区=1.13 宽度=1.11 v=0.10 w=-0.02
+[patrol_node-14] [INFO] [1797339539.353562295] [corridor_patrol]: NAV x=5.31 y=-0.14 yaw=-2.42 lane=-0.73 commit=1 阻挡距=1.18 段=2 扇区=1.06 宽度=1.10 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339540.353592838] [corridor_patrol]: NAV x=5.24 y=-0.20 yaw=-2.45 lane=-0.73 commit=1 阻挡距=1.11 段=2 扇区=1.00 宽度=1.10 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339541.353581067] [corridor_patrol]: NAV x=5.16 y=-0.26 yaw=-2.48 lane=-0.73 commit=1 阻挡距=1.05 段=2 扇区=0.95 宽度=1.09 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339542.403605034] [corridor_patrol]: NAV x=5.08 y=-0.33 yaw=-2.51 lane=-0.73 commit=1 阻挡距=0.96 段=2 扇区=0.88 宽度=1.09 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339543.403627103] [corridor_patrol]: NAV x=5.00 y=-0.38 yaw=-2.54 lane=-0.73 commit=1 阻挡距=0.89 段=2 扇区=0.83 宽度=1.09 v=0.10 w=-0.04
+[patrol_node-14] [INFO] [1797339544.403615110] [corridor_patrol]: NAV x=4.91 y=-0.44 yaw=-2.58 lane=-0.73 commit=1 阻挡距=0.79 段=2 扇区=0.77 宽度=1.09 v=0.10 w=-0.04
+[patrol_node-14] [INFO] [1797339545.403604009] [corridor_patrol]: NAV x=4.82 y=-0.50 yaw=-2.61 lane=-0.73 commit=1 阻挡距=0.70 段=2 扇区=0.71 宽度=1.09 v=0.13 w=-0.05
+[patrol_node-14] [INFO] [1797339546.403564663] [corridor_patrol]: NAV x=4.70 y=-0.56 yaw=-2.67 lane=-0.73 commit=1 阻挡距=0.58 段=2 扇区=0.69 宽度=1.08 v=0.13 w=-0.07
+[patrol_node-14] [INFO] [1797339547.403561394] [corridor_patrol]: NAV x=4.48 y=-0.66 yaw=-2.79 lane=-0.73 commit=1 阻挡距=0.37 段=2 扇区=inf 宽度=1.08 v=0.30 w=-0.25
+[patrol_node-14] [INFO] [1797339548.403578454] [corridor_patrol]: NAV x=4.20 y=-0.73 yaw=-3.01 lane=-0.73 commit=1 阻挡距=0.09 段=1 扇区=inf 宽度=1.24 v=0.30 w=-0.20
+[patrol_node-14] [INFO] [1797339549.453592109] [corridor_patrol]: NAV x=3.89 y=-0.74 yaw=3.14 lane=-0.73 commit=1 阻挡距=0.00 段=2 扇区=7.61 宽度=1.16 v=0.30 w=-0.06
+[patrol_node-14] [INFO] [1797339550.453589326] [corridor_patrol]: NAV x=3.59 y=-0.74 yaw=3.11 lane=-0.73 commit=1 阻挡距=inf 段=0 扇区=7.31 宽度=2.64 v=0.30 w=0.01
+[patrol_node-14] [INFO] [1797339551.003598172] [corridor_patrol]: 已越过障碍，回到航点车道 y=+0.00
+[patrol_node-14] [INFO] [1797339551.453594612] [corridor_patrol]: NAV x=3.35 y=-0.72 yaw=2.83 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=7.05 宽度=2.64 v=0.16 w=-0.80
+[patrol_node-14] [INFO] [1797339552.453605425] [corridor_patrol]: NAV x=3.20 y=-0.62 yaw=2.41 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=6.89 宽度=2.64 v=0.19 w=-0.11
+[patrol_node-14] [INFO] [1797339553.453586847] [corridor_patrol]: NAV x=3.06 y=-0.49 yaw=2.40 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=6.76 宽度=2.64 v=0.19 w=0.08
+[patrol_node-14] [INFO] [1797339554.453558397] [corridor_patrol]: NAV x=2.86 y=-0.33 yaw=2.52 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=6.59 宽度=2.64 v=0.30 w=0.19
+[patrol_node-14] [INFO] [1797339555.453572812] [corridor_patrol]: NAV x=2.60 y=-0.18 yaw=2.72 lane=0.00 commit=0 阻挡距=inf 段=0 扇区=6.33 宽度=2.64 v=0.30 w=0.22
+[patrol_node-14] [INFO] [1797339556.503604011] [corridor_patrol]: NAV x=2.31 y=-0.08 yaw=2.91 lane=0.00 commit=0 阻挡距=inf 段=0 扇区=6.06 宽度=2.64 v=0.30 w=0.16
+[patrol_node-14] [INFO] [1797339557.503593087] [corridor_patrol]: NAV x=2.01 y=-0.03 yaw=3.03 lane=0.00 commit=0 阻挡距=inf 段=0 扇区=5.79 宽度=2.64 v=0.30 w=0.10
+[patrol_node-14] [INFO] [1797339558.503602627] [corridor_patrol]: NAV x=1.71 y=-0.01 yaw=3.10 lane=0.00 commit=0 阻挡距=inf 段=0 扇区=5.47 宽度=2.64 v=0.30 w=0.05
+[patrol_node-14] [INFO] [1797339559.503595429] [corridor_patrol]: NAV x=1.41 y=-0.00 yaw=3.13 lane=0.00 commit=0 阻挡距=inf 段=0 扇区=5.19 宽度=2.64 v=0.30 w=0.02
+[patrol_node-14] [INFO] [1797339560.503568782] [corridor_patrol]: NAV x=1.11 y=0.00 yaw=3.14 lane=0.00 commit=0 阻挡距=inf 段=0 扇区=4.87 宽度=2.64 v=0.30 w=0.01
+[patrol_node-14] [INFO] [1797339561.503572466] [corridor_patrol]: NAV x=0.81 y=0.00 yaw=-3.14 lane=0.00 commit=0 阻挡距=inf 段=0 扇区=4.59 宽度=2.64 v=0.30 w=0.00
+[patrol_node-14] [INFO] [1797339562.503547664] [corridor_patrol]: NAV x=0.51 y=0.00 yaw=-3.14 lane=0.00 commit=0 阻挡距=inf 段=0 扇区=4.31 宽度=2.64 v=0.30 w=-0.00
+[patrol_node-14] [INFO] [1797339563.503561336] [corridor_patrol]: NAV x=0.22 y=0.00 yaw=-3.14 lane=0.00 commit=0 阻挡距=inf 段=0 扇区=4.00 宽度=2.64 v=0.30 w=-0.00
+[patrol_node-14] [INFO] [1797339564.503562150] [corridor_patrol]: NAV x=-0.08 y=0.00 yaw=-3.14 lane=0.00 commit=0 阻挡距=inf 段=0 扇区=3.69 宽度=2.64 v=0.30 w=-0.00
+[patrol_node-14] [INFO] [1797339565.553596813] [corridor_patrol]: NAV x=-0.40 y=0.00 yaw=-3.14 lane=0.00 commit=0 阻挡距=inf 段=0 扇区=3.35 宽度=2.64 v=0.30 w=-0.00
+[patrol_node-14] [INFO] [1797339566.553568083] [corridor_patrol]: NAV x=-0.70 y=0.00 yaw=3.14 lane=0.00 commit=0 阻挡距=inf 段=0 扇区=3.06 宽度=2.64 v=0.30 w=0.01
+[patrol_node-14] [INFO] [1797339567.553611579] [corridor_patrol]: NAV x=-1.00 y=0.00 yaw=3.14 lane=0.00 commit=0 阻挡距=inf 段=0 扇区=2.77 宽度=2.64 v=0.30 w=0.02
+[patrol_node-14] [INFO] [1797339568.553569351] [corridor_patrol]: NAV x=-1.30 y=0.00 yaw=3.14 lane=0.00 commit=0 阻挡距=inf 段=2 扇区=2.47 宽度=2.64 v=0.30 w=0.02
+[patrol_node-14] [INFO] [1797339569.553603808] [corridor_patrol]: NAV x=-1.60 y=0.00 yaw=3.14 lane=0.00 commit=0 阻挡距=inf 段=2 扇区=2.17 宽度=2.64 v=0.30 w=0.02
+[patrol_node-14] [WARN] [1797339570.553546718] [corridor_patrol]: 前方障碍簇 y[-1.28,+0.22]（最近 1.98 m）→ 锁定左让位车道 y=+0.73（两侧余量 +1.10/+0.04）
+[patrol_node-14] [INFO] [1797339570.553636949] [corridor_patrol]: NAV x=-1.90 y=0.01 yaw=3.14 lane=0.73 commit=1 阻挡距=1.98 段=2 扇区=1.87 宽度=1.10 v=0.16 w=-0.80
+[patrol_node-14] [INFO] [1797339571.553572385] [corridor_patrol]: NAV x=-2.08 y=0.05 yaw=2.68 lane=0.73 commit=1 阻挡距=1.81 段=2 扇区=1.68 宽度=1.13 v=0.19 w=-0.20
+[patrol_node-14] [INFO] [1797339572.603618192] [corridor_patrol]: NAV x=-2.25 y=0.15 yaw=2.60 lane=0.73 commit=1 阻挡距=1.64 段=2 扇区=1.53 宽度=1.09 v=0.18 w=-0.01
+[patrol_node-14] [INFO] [1797339573.603613734] [corridor_patrol]: NAV x=-2.36 y=0.22 yaw=2.60 lane=0.73 commit=1 阻挡距=1.52 段=2 扇区=1.42 宽度=1.09 v=0.10 w=0.02
+[patrol_node-14] [INFO] [1797339574.603583440] [corridor_patrol]: NAV x=-2.44 y=0.27 yaw=2.62 lane=0.73 commit=1 阻挡距=1.44 段=2 扇区=1.34 宽度=1.09 v=0.10 w=0.02
+[patrol_node-14] [INFO] [1797339575.603583573] [corridor_patrol]: NAV x=-2.53 y=0.32 yaw=2.64 lane=0.73 commit=1 阻挡距=1.35 段=2 扇区=1.27 宽度=1.09 v=0.10 w=0.02
+[patrol_node-14] [INFO] [1797339576.603572689] [corridor_patrol]: NAV x=-2.62 y=0.36 yaw=2.66 lane=0.73 commit=1 阻挡距=1.27 段=2 扇区=1.18 宽度=1.09 v=0.10 w=0.02
+[patrol_node-14] [INFO] [1797339577.603563635] [corridor_patrol]: NAV x=-2.71 y=0.41 yaw=2.69 lane=0.73 commit=1 阻挡距=1.17 段=2 扇区=1.11 宽度=1.10 v=0.10 w=0.03
+[patrol_node-14] [INFO] [1797339578.603541186] [corridor_patrol]: NAV x=-2.80 y=0.45 yaw=2.71 lane=0.73 commit=1 阻挡距=1.08 段=2 扇区=1.04 宽度=1.09 v=0.10 w=0.03
+[patrol_node-14] [INFO] [1797339579.603624668] [corridor_patrol]: NAV x=-2.90 y=0.50 yaw=2.74 lane=0.73 commit=1 阻挡距=0.98 段=2 扇区=0.95 宽度=1.08 v=0.15 w=0.04
+[patrol_node-14] [INFO] [1797339580.603564114] [corridor_patrol]: NAV x=-3.04 y=0.55 yaw=2.78 lane=0.73 commit=1 阻挡距=0.84 段=2 扇区=0.85 宽度=1.08 v=0.13 w=0.04
+[patrol_node-14] [INFO] [1797339581.653591921] [corridor_patrol]: NAV x=-3.17 y=0.60 yaw=2.82 lane=0.73 commit=1 阻挡距=0.70 段=2 扇区=0.78 宽度=1.09 v=0.13 w=0.05
+[patrol_node-14] [INFO] [1797339582.653615880] [corridor_patrol]: NAV x=-3.30 y=0.64 yaw=2.87 lane=0.73 commit=1 阻挡距=0.58 段=2 扇区=0.70 宽度=1.09 v=0.13 w=0.05
+[patrol_node-14] [INFO] [1797339583.653592318] [corridor_patrol]: NAV x=-3.43 y=0.67 yaw=2.93 lane=0.73 commit=1 阻挡距=0.46 段=2 扇区=0.65 宽度=1.09 v=0.13 w=0.08
+[patrol_node-14] [INFO] [1797339584.653594416] [corridor_patrol]: NAV x=-3.56 y=0.70 yaw=3.01 lane=0.73 commit=1 阻挡距=0.33 段=2 扇区=0.61 宽度=1.07 v=0.13 w=0.07
+[patrol_node-14] [INFO] [1797339585.653564129] [corridor_patrol]: NAV x=-3.79 y=0.72 yaw=3.06 lane=0.73 commit=1 阻挡距=0.11 段=2 扇区=3.93 宽度=1.09 v=0.30 w=0.09
+[patrol_node-14] [INFO] [1797339586.653563880] [corridor_patrol]: NAV x=-4.09 y=0.73 yaw=3.12 lane=0.73 commit=1 阻挡距=0.01 段=2 扇区=3.65 宽度=1.15 v=0.30 w=0.06
+[patrol_node-14] [INFO] [1797339587.653566779] [corridor_patrol]: NAV x=-4.39 y=0.73 yaw=-3.14 lane=0.73 commit=1 阻挡距=inf 段=0 扇区=3.36 宽度=2.64 v=0.30 w=0.02
+[patrol_node-14] [INFO] [1797339588.203542581] [corridor_patrol]: 已越过障碍，回到航点车道 y=+0.00
+[patrol_node-14] [INFO] [1797339588.653569014] [corridor_patrol]: NAV x=-4.62 y=0.72 yaw=-2.84 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=3.12 宽度=2.64 v=0.16 w=0.80
+[patrol_node-14] [INFO] [1797339589.653579498] [corridor_patrol]: NAV x=-4.77 y=0.62 yaw=-2.40 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=2.99 宽度=2.64 v=0.19 w=0.12
+[patrol_node-14] [INFO] [1797339590.703577651] [corridor_patrol]: NAV x=-4.92 y=0.48 yaw=-2.40 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=2.84 宽度=2.64 v=0.19 w=-0.09
+[patrol_node-14] [INFO] [1797339591.703559006] [corridor_patrol]: NAV x=-5.12 y=0.32 yaw=-2.53 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=2.67 宽度=2.64 v=0.30 w=-0.20
+[patrol_node-14] [INFO] [1797339592.703587080] [corridor_patrol]: NAV x=-5.38 y=0.17 yaw=-2.73 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=2.48 宽度=2.64 v=0.30 w=-0.22
+[patrol_node-14] [INFO] [1797339593.703563288] [corridor_patrol]: NAV x=-5.66 y=0.08 yaw=-2.91 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=2.25 宽度=2.64 v=0.30 w=-0.16
+[patrol_node-14] [INFO] [1797339594.703553361] [corridor_patrol]: NAV x=-5.96 y=0.03 yaw=-3.03 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=1.98 宽度=2.05 v=0.30 w=-0.10
+[patrol_node-14] [INFO] [1797339595.703555223] [corridor_patrol]: NAV x=-6.26 y=0.01 yaw=-3.10 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=1.72 宽度=2.06 v=0.30 w=-0.05
+[patrol_node-14] [INFO] [1797339596.703531930] [corridor_patrol]: NAV x=-6.55 y=0.00 yaw=-3.13 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=1.49 宽度=2.05 v=0.27 w=-0.02
+[patrol_node-14] [INFO] [1797339597.703559556] [corridor_patrol]: NAV x=-6.80 y=-0.00 yaw=-3.14 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=1.28 宽度=2.05 v=0.23 w=-0.01
+[patrol_node-14] [INFO] [1797339598.703620919] [corridor_patrol]: NAV x=-7.01 y=-0.00 yaw=3.14 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=1.12 宽度=2.05 v=0.19 w=-0.00
+[patrol_node-14] [INFO] [1797339599.753582319] [corridor_patrol]: NAV x=-7.19 y=-0.00 yaw=3.14 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=1.01 宽度=2.04 v=0.16 w=0.00
+[patrol_node-14] [INFO] [1797339599.787805879] [corridor_patrol]: 收到 /inspection/enabled=false，立即停车
+[patrol_node-14] [INFO] [1797339602.107979122] [corridor_patrol]: 收到 /inspection/enabled=true，开始/继续巡检（目标 1）
+[patrol_node-14] [INFO] [1797339602.153568520] [corridor_patrol]: NAV x=-7.21 y=-0.00 yaw=3.11 lane=-0.51 commit=0 阻挡距=inf 段=1 扇区=1.00 宽度=2.64 v=0.00 w=0.80
+[patrol_node-14] [INFO] [1797339603.153569543] [corridor_patrol]: NAV x=-7.21 y=0.00 yaw=-2.44 lane=-0.51 commit=0 阻挡距=inf 段=1 扇区=2.65 宽度=2.64 v=0.00 w=0.80
+[patrol_node-14] [INFO] [1797339604.153572460] [corridor_patrol]: NAV x=-7.21 y=-0.01 yaw=-1.70 lane=-0.51 commit=0 阻挡距=inf 段=0 扇区=2.86 宽度=2.64 v=0.11 w=0.80
+[patrol_node-14] [INFO] [1797339605.153554865] [corridor_patrol]: NAV x=-7.15 y=-0.18 yaw=-0.95 lane=-0.51 commit=0 阻挡距=inf 段=0 扇区=2.92 宽度=2.64 v=0.27 w=0.69
+[patrol_node-14] [INFO] [1797339606.153537338] [corridor_patrol]: NAV x=-6.93 y=-0.36 yaw=-0.47 lane=-0.51 commit=0 阻挡距=inf 段=0 扇区=2.69 宽度=2.64 v=0.29 w=0.36
+[patrol_node-14] [INFO] [1797339607.153564548] [corridor_patrol]: NAV x=-6.66 y=-0.45 yaw=-0.22 lane=-0.51 commit=0 阻挡距=inf 段=2 扇区=2.40 宽度=2.64 v=0.30 w=0.20
+[patrol_node-14] [INFO] [1797339608.203568253] [corridor_patrol]: NAV x=-6.35 y=-0.50 yaw=-0.08 lane=-0.51 commit=0 阻挡距=inf 段=2 扇区=2.11 宽度=2.64 v=0.30 w=0.09
+[patrol_node-14] [WARN] [1797339608.803577786] [corridor_patrol]: 前方障碍簇 y[-1.28,-0.69]（最近 1.99 m）→ 锁定左让位车道 y=-0.18（两侧余量 +2.01/+0.04）
+[patrol_node-14] [INFO] [1797339608.903564084] [corridor_patrol]: 到达 bulletin_01（x=-6.14 y=-0.51，残差 0.138 m），开始对准板面
+[patrol_node-14] [INFO] [1797339611.903559809] [corridor_patrol]: 已对准 bulletin_01（yaw 残差 0.096 rad），停靠 3.0 s
+[patrol_node-14] [INFO] [1797339614.903520276] [corridor_patrol]: 前往下一目标 bulletin_03
+[patrol_node-14] [INFO] [1797339614.953576034] [corridor_patrol]: NAV x=-6.12 y=-0.51 yaw=1.48 lane=-0.18 commit=1 阻挡距=inf 段=2 扇区=2.12 宽度=2.64 v=0.00 w=-0.80
+[patrol_node-14] [WARN] [1797339615.153580719] [corridor_patrol]: 让位车道 y=-0.18 被新出现的障碍挡住（余量 < 0.35 m）→ 换到另一侧
+[patrol_node-14] [WARN] [1797339615.203557084] [corridor_patrol]: 前方障碍簇 y[-1.14,+0.22]（最近 2.00 m）→ 锁定右让位车道 y=-1.05（两侧余量 +1.10/+0.18）
+[patrol_node-14] [INFO] [1797339615.953590798] [corridor_patrol]: NAV x=-6.12 y=-0.50 yaw=0.75 lane=-1.05 commit=1 阻挡距=inf 段=2 扇区=1.86 宽度=2.01 v=0.00 w=-0.80
+[patrol_node-14] [WARN] [1797339616.253572400] [corridor_patrol]: 让位车道 y=-1.05 被新出现的障碍挡住（余量 < 0.35 m）→ 换到另一侧
+[patrol_node-14] [WARN] [1797339616.303576341] [corridor_patrol]: 前方障碍簇 y[-1.27,+0.19]（最近 1.99 m）→ 锁定左让位车道 y=+0.70（两侧余量 +1.13/+0.05）
+[patrol_node-14] [INFO] [1797339616.953563411] [corridor_patrol]: NAV x=-6.02 y=-0.42 yaw=0.75 lane=0.70 commit=1 阻挡距=1.91 段=2 扇区=1.78 宽度=1.13 v=0.19 w=0.18
+[patrol_node-14] [INFO] [1797339617.953564675] [corridor_patrol]: NAV x=-5.88 y=-0.28 yaw=0.80 lane=0.70 commit=1 阻挡距=1.77 段=2 扇区=1.67 宽度=1.12 v=0.19 w=-0.02
+[patrol_node-14] [INFO] [1797339618.953586488] [corridor_patrol]: NAV x=-5.75 y=-0.15 yaw=0.76 lane=0.70 commit=1 阻挡距=1.64 段=2 扇区=1.52 宽度=1.11 v=0.18 w=-0.04
+[patrol_node-14] [INFO] [1797339619.953584184] [corridor_patrol]: NAV x=-5.66 y=-0.06 yaw=0.73 lane=0.70 commit=1 阻挡距=1.55 段=2 扇区=1.42 宽度=1.12 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339620.953575477] [corridor_patrol]: NAV x=-5.58 y=0.00 yaw=0.70 lane=0.70 commit=1 阻挡距=1.46 段=2 扇区=1.33 宽度=1.10 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339621.953548748] [corridor_patrol]: NAV x=-5.51 y=0.06 yaw=0.68 lane=0.70 commit=1 阻挡距=1.37 段=2 扇区=1.25 宽度=1.10 v=0.10 w=-0.02
+[patrol_node-14] [INFO] [1797339622.953536560] [corridor_patrol]: NAV x=-5.43 y=0.13 yaw=0.66 lane=0.70 commit=1 阻挡距=1.29 段=2 扇区=1.16 宽度=1.10 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339623.953561879] [corridor_patrol]: NAV x=-5.35 y=0.19 yaw=0.63 lane=0.70 commit=1 阻挡距=1.23 段=2 扇区=1.12 宽度=1.09 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339625.003601880] [corridor_patrol]: NAV x=-5.26 y=0.25 yaw=0.60 lane=0.70 commit=1 阻挡距=1.13 段=2 扇区=1.03 宽度=1.11 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339626.003602222] [corridor_patrol]: NAV x=-5.18 y=0.30 yaw=0.58 lane=0.70 commit=1 阻挡距=1.06 段=2 扇区=0.97 宽度=1.10 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339627.003568920] [corridor_patrol]: NAV x=-5.09 y=0.36 yaw=0.55 lane=0.70 commit=1 阻挡距=0.97 段=2 扇区=0.90 宽度=1.09 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339628.003559673] [corridor_patrol]: NAV x=-5.01 y=0.41 yaw=0.52 lane=0.70 commit=1 阻挡距=0.89 段=2 扇区=0.84 宽度=1.09 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339629.003577158] [corridor_patrol]: NAV x=-4.92 y=0.45 yaw=0.48 lane=0.70 commit=1 阻挡距=0.81 段=2 扇区=0.78 宽度=1.09 v=0.13 w=-0.04
+[patrol_node-14] [INFO] [1797339630.003533947] [corridor_patrol]: NAV x=-4.80 y=0.51 yaw=0.44 lane=0.70 commit=1 阻挡距=0.68 段=2 扇区=0.70 宽度=1.10 v=0.13 w=-0.05
+[patrol_node-14] [INFO] [1797339631.003538944] [corridor_patrol]: NAV x=-4.67 y=0.57 yaw=0.39 lane=0.70 commit=1 阻挡距=0.56 段=2 扇区=0.65 宽度=1.09 v=0.13 w=-0.06
+[patrol_node-14] [INFO] [1797339632.003574257] [corridor_patrol]: NAV x=-4.55 y=0.61 yaw=0.31 lane=0.70 commit=1 阻挡距=0.43 段=2 扇区=0.63 宽度=1.09 v=0.13 w=-0.11
+[patrol_node-14] [INFO] [1797339633.003547369] [corridor_patrol]: NAV x=-4.38 y=0.66 yaw=0.21 lane=0.70 commit=1 阻挡距=0.27 段=2 扇区=3.18 宽度=1.09 v=0.30 w=-0.15
+[patrol_node-14] [INFO] [1797339634.053591533] [corridor_patrol]: NAV x=-4.07 y=0.70 yaw=0.06 lane=0.70 commit=1 阻挡距=0.04 段=1 扇区=2.88 宽度=1.27 v=0.30 w=-0.11
+[patrol_node-14] [INFO] [1797339635.053585027] [corridor_patrol]: NAV x=-3.77 y=0.71 yaw=-0.01 lane=0.70 commit=1 阻挡距=inf 段=1 扇区=2.56 宽度=2.64 v=0.30 w=-0.02
+[patrol_node-14] [INFO] [1797339636.053640120] [corridor_patrol]: NAV x=-3.47 y=0.70 yaw=-0.02 lane=0.70 commit=1 阻挡距=inf 段=1 扇区=2.30 宽度=2.64 v=0.30 w=0.02
+[patrol_node-14] [INFO] [1797339636.253587173] [corridor_patrol]: 已越过障碍，回到航点车道 y=+0.51
+[patrol_node-14] [INFO] [1797339637.053587391] [corridor_patrol]: NAV x=-3.17 y=0.67 yaw=-0.21 lane=0.51 commit=0 阻挡距=inf 段=1 扇区=2.02 宽度=2.64 v=0.30 w=-0.08
+[patrol_node-14] [WARN] [1797339637.153609135] [corridor_patrol]: 前方障碍簇 y[-0.19,+0.26]（最近 1.98 m）→ 锁定左让位车道 y=+0.77（两侧余量 +1.06/+1.13）
+[patrol_node-14] [INFO] [1797339638.053557796] [corridor_patrol]: NAV x=-2.88 y=0.64 yaw=0.04 lane=0.77 commit=1 阻挡距=1.72 段=1 扇区=1.71 宽度=1.07 v=0.30 w=0.14
+[patrol_node-14] [INFO] [1797339639.053553625] [corridor_patrol]: NAV x=-2.59 y=0.67 yaw=0.11 lane=0.77 commit=1 阻挡距=1.43 段=1 扇区=1.45 宽度=1.09 v=0.27 w=0.03
+[patrol_node-14] [INFO] [1797339640.053552370] [corridor_patrol]: NAV x=-2.35 y=0.70 yaw=0.12 lane=0.77 commit=1 阻挡距=1.20 段=1 扇区=1.23 宽度=1.08 v=0.22 w=-0.00
+[patrol_node-14] [INFO] [1797339641.053569712] [corridor_patrol]: NAV x=-2.16 y=0.72 yaw=0.12 lane=0.77 commit=1 阻挡距=1.00 段=1 扇区=1.08 宽度=1.13 v=0.18 w=0.03
+[patrol_node-14] [INFO] [1797339642.053563816] [corridor_patrol]: 已越过障碍，回到航点车道 y=+0.51
+[patrol_node-14] [INFO] [1797339642.103568019] [corridor_patrol]: NAV x=-1.99 y=0.73 yaw=-0.18 lane=0.51 commit=0 阻挡距=inf 段=1 扇区=0.94 宽度=2.64 v=0.00 w=-0.80
+[patrol_node-14] [INFO] [1797339643.103593711] [corridor_patrol]: NAV x=-1.97 y=0.71 yaw=-0.92 lane=0.51 commit=0 阻挡距=inf 段=2 扇区=0.93 宽度=2.09 v=0.08 w=-0.80
+[patrol_node-14] [WARN] [1797339643.553566239] [corridor_patrol]: 前方障碍簇 y[-1.18,+0.14]（最近 1.93 m）→ 锁定左让位车道 y=+0.65（两侧余量 +1.18/+0.14）
+[patrol_node-14] [INFO] [1797339644.103576639] [corridor_patrol]: NAV x=-1.96 y=0.68 yaw=-1.66 lane=0.65 commit=1 阻挡距=1.93 段=3 扇区=0.88 宽度=1.11 v=0.00 w=-0.80
+[patrol_node-14] [INFO] [1797339644.603564394] [corridor_patrol]: 到达 bulletin_03（x=-1.97 y=0.66，残差 0.149 m），开始对准板面
+[patrol_node-14] [INFO] [1797339645.803536704] [corridor_patrol]: 已对准 bulletin_03（yaw 残差 0.095 rad），停靠 3.0 s
+[patrol_node-14] [INFO] [1797339648.803647655] [corridor_patrol]: 前往下一目标 bulletin_02
+[patrol_node-14] [WARN] [1797339648.853566475] [corridor_patrol]: 让位车道 y=+0.65 被新出现的障碍挡住（余量 < 0.35 m）→ 换到另一侧
+[patrol_node-14] [INFO] [1797339648.853642329] [corridor_patrol]: NAV x=-1.97 y=0.65 yaw=-1.66 lane=-0.51 commit=0 阻挡距=0.81 段=3 扇区=0.89 宽度=1.14 v=0.08 w=0.80
+[patrol_node-14] [WARN] [1797339648.903555988] [corridor_patrol]: 前方障碍簇 y[-0.18,+0.27]（最近 0.81 m）→ 锁定右让位车道 y=-0.69（两侧余量 +1.05/+1.14）
+[patrol_node-14] [INFO] [1797339649.853603059] [corridor_patrol]: NAV x=-1.96 y=0.57 yaw=-1.28 lane=-0.69 commit=1 阻挡距=0.81 段=3 扇区=0.84 宽度=1.13 v=0.09 w=0.17
+[patrol_node-14] [INFO] [1797339650.853573172] [corridor_patrol]: NAV x=-1.93 y=0.49 yaw=-1.18 lane=-0.69 commit=1 阻挡距=0.77 段=2 扇区=0.77 宽度=1.12 v=0.09 w=0.04
+[patrol_node-14] [INFO] [1797339651.853612872] [corridor_patrol]: NAV x=-1.90 y=0.41 yaw=-1.16 lane=-0.69 commit=1 阻挡距=0.74 段=2 扇区=0.70 宽度=1.11 v=0.09 w=0.03
+[patrol_node-14] [INFO] [1797339652.853582144] [corridor_patrol]: NAV x=-1.86 y=0.33 yaw=-1.14 lane=-0.69 commit=1 阻挡距=0.70 段=2 扇区=0.64 宽度=1.09 v=0.09 w=0.03
+[patrol_node-14] [INFO] [1797339653.853551065] [corridor_patrol]: NAV x=-1.82 y=0.25 yaw=-1.13 lane=-0.69 commit=1 阻挡距=0.67 段=2 扇区=0.58 宽度=1.11 v=0.09 w=0.03
+[patrol_node-14] [INFO] [1797339654.853539294] [corridor_patrol]: NAV x=-1.79 y=0.17 yaw=-1.11 lane=-0.69 commit=1 阻挡距=0.62 段=2 扇区=0.51 宽度=1.09 v=0.09 w=0.03
+[patrol_node-14] [WARN] [1797339655.403529166] [corridor_patrol]: 让位车道 y=-0.69 被新出现的障碍挡住（余量 < 0.35 m）→ 换到另一侧
+[patrol_node-14] [WARN] [1797339655.453529662] [corridor_patrol]: 前方障碍簇 y[-0.27,+0.28]（最近 0.60 m）→ 锁定左让位车道 y=+0.79（两侧余量 +1.04/+1.05）
+[patrol_node-14] [INFO] [1797339655.853542420] [corridor_patrol]: NAV x=-1.76 y=0.12 yaw=-0.80 lane=0.79 commit=1 阻挡距=0.60 段=1 扇区=0.49 宽度=1.08 v=0.00 w=0.80
+[patrol_node-14] [INFO] [1797339656.853544328] [corridor_patrol]: NAV x=-1.76 y=0.12 yaw=-0.06 lane=0.79 commit=1 阻挡距=0.59 段=1 扇区=0.48 宽度=1.06 v=0.05 w=0.80
+[patrol_node-14] [INFO] [1797339657.853562341] [corridor_patrol]: NAV x=-1.70 y=0.14 yaw=0.64 lane=0.79 commit=1 阻挡距=0.54 段=1 扇区=0.42 宽度=1.07 v=0.08 w=0.45
+[patrol_node-14] [INFO] [1797339658.903582539] [corridor_patrol]: NAV x=-1.63 y=0.20 yaw=0.86 lane=0.79 commit=1 阻挡距=0.47 段=1 扇区=0.41 宽度=1.05 v=0.09 w=0.07
+[patrol_node-14] [INFO] [1797339659.903568026] [corridor_patrol]: NAV x=-1.58 y=0.27 yaw=0.89 lane=0.79 commit=1 阻挡距=0.42 段=1 扇区=2.69 宽度=1.10 v=0.10 w=-0.01
+[patrol_node-14] [INFO] [1797339660.903567894] [corridor_patrol]: NAV x=-1.51 y=0.35 yaw=0.87 lane=0.79 commit=1 阻挡距=0.38 段=1 扇区=2.61 宽度=1.23 v=0.10 w=-0.02
+[patrol_node-14] [INFO] [1797339661.903557962] [corridor_patrol]: NAV x=-1.41 y=0.47 yaw=0.84 lane=0.79 commit=1 阻挡距=inf 段=2 扇区=2.53 宽度=1.34 v=0.30 w=-0.12
+[patrol_node-14] [INFO] [1797339662.903558682] [corridor_patrol]: NAV x=-1.19 y=0.67 yaw=0.60 lane=0.79 commit=1 阻挡距=inf 段=1 扇区=2.37 宽度=2.64 v=0.29 w=-0.38
+[patrol_node-14] [INFO] [1797339663.903533176] [corridor_patrol]: NAV x=-0.92 y=0.79 yaw=0.23 lane=0.79 commit=1 阻挡距=inf 段=1 扇区=2.15 宽度=2.64 v=0.29 w=-0.34
+[patrol_node-14] [INFO] [1797339664.903529010] [corridor_patrol]: NAV x=-0.63 y=0.82 yaw=0.01 lane=0.79 commit=1 阻挡距=1.84 段=1 扇区=1.87 宽度=1.06 v=0.30 w=-0.13
+[patrol_node-14] [INFO] [1797339665.553592557] [corridor_patrol]: 已越过障碍，回到航点车道 y=-0.51
+[patrol_node-14] [WARN] [1797339665.603563189] [corridor_patrol]: 前方障碍簇 y[-0.22,+0.32]（最近 1.65 m）→ 锁定左让位车道 y=+0.83（两侧余量 +1.00/+1.10）
+[patrol_node-14] [INFO] [1797339665.903554532] [corridor_patrol]: NAV x=-0.34 y=0.81 yaw=-0.04 lane=0.83 commit=1 阻挡距=1.56 段=1 扇区=1.63 宽度=1.11 v=0.30 w=0.10
+[patrol_node-14] [INFO] [1797339666.953598080] [corridor_patrol]: NAV x=-0.06 y=0.81 yaw=0.02 lane=0.83 commit=1 阻挡距=1.27 段=1 扇区=1.35 宽度=1.09 v=0.24 w=0.02
+[patrol_node-14] [INFO] [1797339667.953564755] [corridor_patrol]: NAV x=0.17 y=0.81 yaw=0.03 lane=0.83 commit=1 阻挡距=1.04 段=1 扇区=1.17 宽度=1.10 v=0.20 w=0.00
+[patrol_node-14] [INFO] [1797339668.953590503] [corridor_patrol]: NAV x=0.35 y=0.82 yaw=0.03 lane=0.83 commit=1 阻挡距=0.86 段=1 扇区=1.03 宽度=1.12 v=0.17 w=-0.00
+[patrol_node-14] [INFO] [1797339669.953578518] [corridor_patrol]: NAV x=0.50 y=0.82 yaw=0.02 lane=0.83 commit=1 阻挡距=0.71 段=1 扇区=0.90 宽度=1.14 v=0.14 w=-0.00
+[patrol_node-14] [INFO] [1797339670.953540662] [corridor_patrol]: NAV x=0.64 y=0.83 yaw=0.02 lane=0.83 commit=1 阻挡距=0.57 段=1 扇区=0.81 宽度=1.15 v=0.13 w=-0.00
+[patrol_node-14] [INFO] [1797339671.953528241] [corridor_patrol]: NAV x=0.77 y=0.83 yaw=0.01 lane=0.83 commit=1 阻挡距=0.44 段=1 扇区=0.72 宽度=1.18 v=0.13 w=-0.01
+[patrol_node-14] [INFO] [1797339672.953569553] [corridor_patrol]: NAV x=0.91 y=0.83 yaw=0.01 lane=0.83 commit=1 阻挡距=0.31 段=1 扇区=0.66 宽度=1.18 v=0.13 w=-0.01
+[patrol_node-14] [INFO] [1797339673.953694481] [corridor_patrol]: NAV x=1.04 y=0.83 yaw=0.00 lane=0.83 commit=1 阻挡距=0.18 段=1 扇区=0.63 宽度=1.21 v=0.13 w=-0.00
+[patrol_node-14] [INFO] [1797339675.003590220] [corridor_patrol]: NAV x=1.24 y=0.83 yaw=0.00 lane=0.83 commit=1 阻挡距=inf 段=2 扇区=2.45 宽度=1.29 v=0.30 w=-0.00
+[patrol_node-14] [INFO] [1797339676.003695696] [corridor_patrol]: NAV x=1.54 y=0.83 yaw=-0.05 lane=0.83 commit=1 阻挡距=0.00 段=3 扇区=2.16 宽度=1.25 v=0.30 w=-0.14
+[patrol_node-14] [WARN] [1797339676.953577679] [corridor_patrol]: 让位车道 y=+0.83 被新出现的障碍挡住（余量 < 0.35 m）→ 换到另一侧
+[patrol_node-14] [INFO] [1797339677.003609081] [corridor_patrol]: NAV x=1.83 y=0.79 yaw=-0.23 lane=-0.51 commit=0 阻挡距=inf 段=2 扇区=1.88 宽度=1.98 v=0.00 w=-0.80
+[patrol_node-14] [WARN] [1797339677.203562998] [corridor_patrol]: 前方障碍簇 y[-0.11,+1.32]（最近 0.00 m）→ 锁定右让位车道 y=-0.62（两侧余量 -0.00/+1.21）
+[patrol_node-14] [INFO] [1797339678.003558089] [corridor_patrol]: NAV x=1.86 y=0.76 yaw=-0.97 lane=-0.62 commit=1 阻挡距=0.00 段=3 扇区=0.64 宽度=1.13 v=0.07 w=-0.80
+[patrol_node-14] [WARN] [1797339678.253553437] [corridor_patrol]: 让位车道 y=-0.62 被新出现的障碍挡住（余量 < 0.35 m）→ 换到另一侧
+[patrol_node-14] [WARN] [1797339678.303535337] [corridor_patrol]: 前方障碍簇 y[-0.15,+1.28]（最近 0.00 m）→ 锁定左让位车道 y=+1.05（两侧余量 +0.04/+1.17）
+[patrol_node-14] [INFO] [1797339679.003543313] [corridor_patrol]: NAV x=1.95 y=0.66 yaw=-0.71 lane=1.05 commit=1 阻挡距=1.94 段=3 扇区=1.78 宽度=1.10 v=0.29 w=0.46
+[patrol_node-14] [INFO] [1797339680.003472222] [corridor_patrol]: NAV x=2.02 y=0.60 yaw=-1.09 lane=1.05 commit=1 阻挡距=0.43 段=3 扇区=1.83 宽度=1.14 v=0.00 w=-0.80
+[patrol_node-14] [INFO] [1797339681.003577114] [corridor_patrol]: NAV x=2.02 y=0.59 yaw=-1.84 lane=1.05 commit=1 阻挡距=0.44 段=2 扇区=0.54 宽度=1.13 v=0.06 w=-0.80
+[patrol_node-14] [INFO] [1797339682.053578923] [corridor_patrol]: NAV x=2.00 y=0.55 yaw=-2.06 lane=1.05 commit=1 阻挡距=inf 段=1 扇区=0.49 宽度=2.64 v=0.00 w=0.80
+[patrol_node-14] [WARN] [1797339682.903524291] [corridor_patrol]: 让位车道 y=+1.05 被新出现的障碍挡住（余量 < 0.35 m）→ 换到另一侧
+[patrol_node-14] [WARN] [1797339682.953559552] [corridor_patrol]: 前方障碍簇 y[-0.22,+0.94]（最近 1.89 m）→ 锁定右让位车道 y=-0.73（两侧余量 +0.38/+1.10）
+[patrol_node-14] [INFO] [1797339683.053571895] [corridor_patrol]: NAV x=2.00 y=0.53 yaw=-1.44 lane=-0.73 commit=1 阻挡距=1.88 段=2 扇区=0.49 宽度=1.15 v=0.09 w=-0.20
+[patrol_node-14] [INFO] [1797339683.353571966] [corridor_patrol]: 已越过障碍，回到航点车道 y=-0.51
+[patrol_node-14] [WARN] [1797339683.403583562] [corridor_patrol]: 前方障碍簇 y[-0.19,+0.30]（最近 0.41 m）→ 锁定右让位车道 y=-0.70（两侧余量 +1.02/+1.13）
+[patrol_node-14] [INFO] [1797339684.053584590] [corridor_patrol]: NAV x=2.00 y=0.44 yaw=-1.54 lane=-0.70 commit=1 阻挡距=0.41 段=2 扇区=0.43 宽度=1.11 v=0.09 w=-0.04
+[patrol_node-14] [WARN] [1797339685.053537646] [corridor_patrol]: 让位车道 y=-0.70 被新出现的障碍挡住（余量 < 0.35 m）→ 换到另一侧
+[patrol_node-14] [INFO] [1797339685.053614513] [corridor_patrol]: NAV x=2.00 y=0.36 yaw=-1.57 lane=-0.51 commit=0 阻挡距=0.42 段=2 扇区=0.37 宽度=1.04 v=0.09 w=-0.01
+[patrol_node-14] [WARN] [1797339685.103529603] [corridor_patrol]: 前方障碍簇 y[-0.20,+0.30]（最近 0.42 m）→ 锁定左让位车道 y=+0.81（两侧余量 +1.02/+1.12）
+[patrol_node-14] [INFO] [1797339685.653547544] [corridor_patrol]: 已越过障碍，回到航点车道 y=-0.51
+[patrol_node-14] [INFO] [1797339686.053527406] [corridor_patrol]: NAV x=1.99 y=0.30 yaw=-1.80 lane=-0.51 commit=0 阻挡距=inf 段=1 扇区=0.35 宽度=2.64 v=0.08 w=0.38
+[patrol_node-14] [WARN] [1797339686.203525834] [corridor_patrol]: 前方障碍簇 y[-0.20,+0.04]（最近 1.93 m）→ 锁定左让位车道 y=+0.55（两侧余量 +1.28/+1.12）
+[patrol_node-14] [INFO] [1797339686.903554914] [corridor_patrol]: 已越过障碍，回到航点车道 y=-0.51
+[patrol_node-14] [WARN] [1797339686.953500891] [corridor_patrol]: 前方障碍簇 y[-0.22,+0.18]（最近 0.41 m）→ 锁定左让位车道 y=+0.69（两侧余量 +1.14/+1.10）
+[patrol_node-14] [INFO] [1797339687.053542842] [corridor_patrol]: NAV x=2.01 y=0.22 yaw=-1.25 lane=0.69 commit=1 阻挡距=0.42 段=3 扇区=5.83 宽度=1.13 v=0.00 w=-0.80
+[patrol_node-14] [WARN] [1797339688.003585810] [corridor_patrol]: 让位车道 y=+0.69 被新出现的障碍挡住（余量 < 0.35 m）→ 换到另一侧
+[patrol_node-14] [WARN] [1797339688.053557269] [corridor_patrol]: 前方障碍簇 y[-0.26,+0.32]（最近 0.41 m）→ 锁定右让位车道 y=-0.77（两侧余量 +1.00/+1.06）
+[patrol_node-14] [INFO] [1797339688.053627652] [corridor_patrol]: NAV x=2.00 y=0.21 yaw=-1.98 lane=-0.77 commit=1 阻挡距=0.41 段=1 扇区=0.32 宽度=1.06 v=0.03 w=0.65
+[patrol_node-14] [INFO] [1797339689.103586902] [corridor_patrol]: NAV x=2.00 y=0.18 yaw=-1.64 lane=-0.77 commit=1 阻挡距=1.89 段=2 扇区=0.34 宽度=1.17 v=0.06 w=0.12
+[patrol_node-14] [INFO] [1797339690.103558579] [corridor_patrol]: NAV x=2.00 y=0.08 yaw=-1.59 lane=-0.77 commit=1 阻挡距=1.88 段=2 扇区=inf 宽度=1.15 v=0.19 w=0.03
+[patrol_node-14] [INFO] [1797339691.103562328] [corridor_patrol]: NAV x=1.99 y=-0.11 yaw=-1.58 lane=-0.77 commit=1 阻挡距=inf 段=1 扇区=inf 宽度=2.64 v=0.19 w=0.02
+[patrol_node-14] [INFO] [1797339692.103569090] [corridor_patrol]: NAV x=1.99 y=-0.31 yaw=-1.57 lane=-0.77 commit=1 阻挡距=inf 段=0 扇区=inf 宽度=2.64 v=0.19 w=0.03
+[patrol_node-14] [INFO] [1797339692.353541099] [corridor_patrol]: 到达 bulletin_02（x=1.99 y=-0.37，残差 0.137 m），开始对准板面
+[patrol_node-14] [INFO] [1797339696.353551029] [corridor_patrol]: 已对准 bulletin_02（yaw 残差 0.952 rad），停靠 3.0 s
+[patrol_node-14] [INFO] [1797339699.353676317] [corridor_patrol]: 前往下一目标 bulletin_04
+[patrol_node-14] [INFO] [1797339699.403545590] [corridor_patrol]: NAV x=1.99 y=-0.39 yaw=0.63 lane=-0.77 commit=1 阻挡距=1.82 段=2 扇区=1.80 宽度=1.11 v=0.00 w=-0.80
+[patrol_node-14] [INFO] [1797339700.303552696] [corridor_patrol]: 已越过障碍，回到航点车道 y=+0.51
+[patrol_node-14] [WARN] [1797339700.353550022] [corridor_patrol]: 前方障碍簇 y[-0.22,+1.22]（最近 1.77 m）→ 锁定右让位车道 y=-0.73（两侧余量 +0.10/+1.10）
+[patrol_node-14] [INFO] [1797339700.403534687] [corridor_patrol]: NAV x=2.05 y=-0.39 yaw=0.01 lane=-0.73 commit=1 阻挡距=1.77 段=2 扇区=1.73 宽度=1.10 v=0.28 w=-0.55
+[patrol_node-14] [INFO] [1797339701.403544383] [corridor_patrol]: NAV x=2.27 y=-0.42 yaw=-0.26 lane=-0.73 commit=1 阻挡距=1.54 段=2 扇区=1.53 宽度=1.09 v=0.10 w=-0.10
+[patrol_node-14] [INFO] [1797339702.403522904] [corridor_patrol]: NAV x=2.37 y=-0.44 yaw=-0.31 lane=-0.73 commit=1 阻挡距=1.46 段=2 扇区=1.44 宽度=1.10 v=0.10 w=-0.01
+[patrol_node-14] [INFO] [1797339703.403532470] [corridor_patrol]: NAV x=2.46 y=-0.48 yaw=-0.31 lane=-0.73 commit=1 阻挡距=1.36 段=2 扇区=1.37 宽度=1.10 v=0.10 w=0.01
+[patrol_node-14] [INFO] [1797339704.403601955] [corridor_patrol]: NAV x=2.64 y=-0.53 yaw=-0.29 lane=-0.73 commit=1 阻挡距=1.17 段=2 扇区=1.22 宽度=1.10 v=0.21 w=0.04
+[patrol_node-14] [INFO] [1797339705.403565725] [corridor_patrol]: NAV x=2.83 y=-0.59 yaw=-0.26 lane=-0.73 commit=1 阻挡距=0.99 段=2 扇区=1.07 宽度=1.09 v=0.18 w=0.04
+[patrol_node-14] [INFO] [1797339706.403581173] [corridor_patrol]: NAV x=2.99 y=-0.62 yaw=-0.22 lane=-0.73 commit=1 阻挡距=0.83 段=2 扇区=0.94 宽度=1.10 v=0.15 w=0.03
+[patrol_node-14] [INFO] [1797339707.403564683] [corridor_patrol]: NAV x=3.13 y=-0.65 yaw=-0.19 lane=-0.73 commit=1 阻挡距=0.70 段=2 扇区=0.85 宽度=1.08 v=0.13 w=0.03
+[patrol_node-14] [INFO] [1797339708.403557607] [corridor_patrol]: NAV x=3.26 y=-0.68 yaw=-0.16 lane=-0.73 commit=1 阻挡距=0.55 段=2 扇区=0.74 宽度=1.09 v=0.13 w=0.03
+[patrol_node-14] [INFO] [1797339709.403529170] [corridor_patrol]: NAV x=3.39 y=-0.70 yaw=-0.13 lane=-0.73 commit=1 阻挡距=0.44 段=2 扇区=0.68 宽度=1.08 v=0.13 w=0.03
+[patrol_node-14] [INFO] [1797339710.403515236] [corridor_patrol]: NAV x=3.53 y=-0.71 yaw=-0.09 lane=-0.73 commit=1 阻挡距=0.30 段=2 扇区=0.61 宽度=1.08 v=0.13 w=0.05
+[patrol_node-14] [INFO] [1797339711.403462026] [corridor_patrol]: NAV x=3.66 y=-0.72 yaw=-0.06 lane=-0.73 commit=1 阻挡距=0.18 段=2 扇区=0.65 宽度=1.08 v=0.13 w=0.03
+[patrol_node-14] [INFO] [1797339712.403529849] [corridor_patrol]: NAV x=3.94 y=-0.73 yaw=-0.02 lane=-0.73 commit=1 阻挡距=0.00 段=1 扇区=3.80 宽度=1.28 v=0.30 w=0.04
+[patrol_node-14] [INFO] [1797339713.453573455] [corridor_patrol]: NAV x=4.26 y=-0.73 yaw=0.00 lane=-0.73 commit=1 阻挡距=inf 段=0 扇区=3.48 宽度=2.64 v=0.30 w=0.01
+[patrol_node-14] [INFO] [1797339714.453559378] [corridor_patrol]: NAV x=4.56 y=-0.73 yaw=0.00 lane=-0.73 commit=1 阻挡距=inf 段=0 扇区=3.16 宽度=2.64 v=0.30 w=0.01
+[patrol_node-14] [INFO] [1797339714.703568907] [corridor_patrol]: 已越过障碍，回到航点车道 y=+0.51
+[patrol_node-14] [INFO] [1797339715.453567832] [corridor_patrol]: NAV x=4.69 y=-0.72 yaw=0.50 lane=0.51 commit=0 阻挡距=inf 段=1 扇区=3.04 宽度=2.64 v=0.14 w=0.80
+[patrol_node-14] [INFO] [1797339716.453540187] [corridor_patrol]: NAV x=4.80 y=-0.60 yaw=1.05 lane=0.51 commit=0 阻挡距=inf 段=2 扇区=1.48 宽度=2.64 v=0.18 w=0.22
+[patrol_node-14] [INFO] [1797339717.453535894] [corridor_patrol]: NAV x=4.88 y=-0.44 yaw=1.13 lane=0.51 commit=0 阻挡距=inf 段=2 扇区=1.37 宽度=2.64 v=0.16 w=-0.01
+[patrol_node-14] [INFO] [1797339718.453523432] [corridor_patrol]: NAV x=4.94 y=-0.31 yaw=1.09 lane=0.51 commit=0 阻挡距=inf 段=1 扇区=1.32 宽度=2.64 v=0.15 w=-0.07
+[patrol_node-14] [INFO] [1797339719.453545914] [corridor_patrol]: NAV x=5.03 y=-0.15 yaw=1.01 lane=0.51 commit=0 阻挡距=inf 段=1 扇区=4.83 宽度=2.64 v=0.19 w=-0.12
+[patrol_node-14] [INFO] [1797339720.453535794] [corridor_patrol]: NAV x=5.15 y=0.01 yaw=0.87 lane=0.51 commit=0 阻挡距=inf 段=1 扇区=4.72 宽度=2.64 v=0.19 w=-0.16
+[patrol_node-14] [INFO] [1797339721.503563840] [corridor_patrol]: NAV x=5.34 y=0.19 yaw=0.68 lane=0.51 commit=0 阻挡距=inf 段=0 扇区=4.54 宽度=2.64 v=0.30 w=-0.25
+[patrol_node-14] [INFO] [1797339722.503556306] [corridor_patrol]: NAV x=5.59 y=0.35 yaw=0.44 lane=0.51 commit=0 阻挡距=inf 段=1 扇区=2.49 宽度=2.64 v=0.30 w=-0.26
+[patrol_node-14] [INFO] [1797339723.503541735] [corridor_patrol]: 到达 bulletin_04（x=5.87 y=0.45，残差 0.145 m），开始对准板面
+[patrol_node-14] [INFO] [1797339726.903505616] [corridor_patrol]: 已对准 bulletin_04（yaw 残差 -0.098 rad），停靠 3.0 s
+[patrol_node-14] [INFO] [1797339729.953689024] [corridor_patrol]: 前往下一目标 start
+[patrol_node-14] [WARN] [1797339730.003517243] [corridor_patrol]: 前方障碍簇 y[-0.22,+0.23]（最近 1.76 m）→ 锁定左让位车道 y=+0.74（两侧余量 +1.09/+1.10）
+[patrol_node-14] [INFO] [1797339730.003580062] [corridor_patrol]: NAV x=5.89 y=0.45 yaw=-1.48 lane=0.74 commit=1 阻挡距=1.76 段=2 扇区=2.29 宽度=1.10 v=0.00 w=-0.80
+[patrol_node-14] [INFO] [1797339731.003578100] [corridor_patrol]: NAV x=5.89 y=0.45 yaw=-2.24 lane=0.74 commit=1 阻挡距=1.76 段=3 扇区=1.69 宽度=1.11 v=0.00 w=-0.80
+[patrol_node-14] [WARN] [1797339731.053543282] [corridor_patrol]: 让位车道 y=+0.74 被新出现的障碍挡住（余量 < 0.35 m）→ 换到另一侧
+[patrol_node-14] [WARN] [1797339731.103569543] [corridor_patrol]: 前方障碍簇 y[-0.18,+1.29]（最近 1.77 m）→ 锁定右让位车道 y=-0.69（两侧余量 +0.03/+1.14）
+[patrol_node-14] [INFO] [1797339732.003536660] [corridor_patrol]: NAV x=5.77 y=0.32 yaw=-2.32 lane=-0.69 commit=1 阻挡距=1.66 段=2 扇区=1.57 宽度=1.12 v=0.19 w=-0.01
+[patrol_node-14] [INFO] [1797339733.003525386] [corridor_patrol]: NAV x=5.67 y=0.22 yaw=-2.33 lane=-0.69 commit=1 阻挡距=1.56 段=2 扇区=1.44 宽度=1.12 v=0.10 w=-0.02
+[patrol_node-14] [INFO] [1797339734.003531883] [corridor_patrol]: NAV x=5.60 y=0.14 yaw=-2.35 lane=-0.69 commit=1 阻挡距=1.50 段=2 扇区=1.37 宽度=1.12 v=0.10 w=-0.02
+[patrol_node-14] [INFO] [1797339735.003562036] [corridor_patrol]: NAV x=5.53 y=0.08 yaw=-2.37 lane=-0.69 commit=1 阻挡距=1.42 段=2 扇区=1.29 宽度=1.11 v=0.10 w=-0.02
+[patrol_node-14] [INFO] [1797339736.003580414] [corridor_patrol]: NAV x=5.46 y=0.01 yaw=-2.39 lane=-0.69 commit=1 阻挡距=1.34 段=2 扇区=1.21 宽度=1.10 v=0.10 w=-0.02
+[patrol_node-14] [INFO] [1797339737.003583957] [corridor_patrol]: NAV x=5.38 y=-0.06 yaw=-2.42 lane=-0.69 commit=1 阻挡距=1.26 段=2 扇区=1.13 宽度=1.09 v=0.10 w=-0.02
+[patrol_node-14] [INFO] [1797339738.003542655] [corridor_patrol]: NAV x=5.31 y=-0.13 yaw=-2.44 lane=-0.69 commit=1 阻挡距=1.18 段=2 扇区=1.05 宽度=1.11 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339739.003522586] [corridor_patrol]: NAV x=5.23 y=-0.19 yaw=-2.47 lane=-0.69 commit=1 阻挡距=1.11 段=2 扇区=1.00 宽度=1.09 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339740.003573692] [corridor_patrol]: NAV x=5.15 y=-0.25 yaw=-2.49 lane=-0.69 commit=1 阻挡距=1.04 段=2 扇区=0.94 宽度=1.10 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339741.003535114] [corridor_patrol]: NAV x=5.07 y=-0.31 yaw=-2.52 lane=-0.69 commit=1 阻挡距=0.95 段=2 扇区=0.87 宽度=1.10 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339742.003522825] [corridor_patrol]: NAV x=4.99 y=-0.37 yaw=-2.56 lane=-0.69 commit=1 阻挡距=0.88 段=2 扇区=0.82 宽度=1.09 v=0.10 w=-0.04
+[patrol_node-14] [INFO] [1797339743.003537780] [corridor_patrol]: NAV x=4.91 y=-0.42 yaw=-2.59 lane=-0.69 commit=1 阻挡距=0.78 段=2 扇区=0.75 宽度=1.09 v=0.10 w=-0.04
+[patrol_node-14] [INFO] [1797339744.053617786] [corridor_patrol]: NAV x=4.80 y=-0.48 yaw=-2.64 lane=-0.69 commit=1 阻挡距=0.68 段=2 扇区=0.68 宽度=1.09 v=0.13 w=-0.06
+[patrol_node-14] [INFO] [1797339745.053624134] [corridor_patrol]: NAV x=4.68 y=-0.54 yaw=-2.69 lane=-0.69 commit=1 阻挡距=0.55 段=2 扇区=0.64 宽度=1.09 v=0.13 w=-0.07
+[patrol_node-14] [INFO] [1797339746.053560135] [corridor_patrol]: NAV x=4.56 y=-0.60 yaw=-2.79 lane=-0.69 commit=1 阻挡距=0.44 段=2 扇区=0.66 宽度=1.09 v=0.13 w=-0.13
+[patrol_node-14] [INFO] [1797339747.053565166] [corridor_patrol]: NAV x=4.34 y=-0.66 yaw=-2.92 lane=-0.69 commit=1 阻挡距=0.23 段=2 扇区=2.72 宽度=1.08 v=0.30 w=-0.19
+[patrol_node-14] [INFO] [1797339748.053545493] [corridor_patrol]: NAV x=4.04 y=-0.70 yaw=-3.08 lane=-0.69 commit=1 阻挡距=0.03 段=2 扇区=2.44 宽度=1.26 v=0.30 w=-0.12
+[patrol_node-14] [INFO] [1797339749.053524706] [corridor_patrol]: NAV x=3.74 y=-0.70 yaw=3.13 lane=-0.69 commit=1 阻挡距=inf 段=1 扇区=2.13 宽度=2.64 v=0.30 w=-0.03
+[patrol_node-14] [WARN] [1797339749.603510772] [corridor_patrol]: 让位车道 y=-0.69 被新出现的障碍挡住（余量 < 0.35 m）→ 换到另一侧
+[patrol_node-14] [WARN] [1797339749.653503819] [corridor_patrol]: 前方障碍簇 y[-0.33,+0.26]（最近 1.98 m）→ 锁定左让位车道 y=+0.77（两侧余量 +1.06/+0.99）
+[patrol_node-14] [INFO] [1797339750.053527230] [corridor_patrol]: NAV x=3.51 y=-0.69 yaw=2.83 lane=0.77 commit=1 阻挡距=1.93 段=2 扇区=1.92 宽度=1.08 v=0.15 w=-0.80
+[patrol_node-14] [INFO] [1797339751.053537653] [corridor_patrol]: NAV x=3.37 y=-0.59 yaw=2.32 lane=0.77 commit=1 阻挡距=1.78 段=3 扇区=1.48 宽度=1.05 v=0.18 w=-0.19
+[patrol_node-14] [INFO] [1797339752.053540062] [corridor_patrol]: NAV x=3.26 y=-0.46 yaw=2.25 lane=0.77 commit=1 阻挡距=1.69 段=3 扇区=1.45 宽度=1.07 v=0.17 w=-0.00
+[patrol_node-14] [INFO] [1797339753.103545681] [corridor_patrol]: NAV x=3.16 y=-0.33 yaw=2.26 lane=0.77 commit=1 阻挡距=1.57 段=2 扇区=1.48 宽度=1.04 v=0.10 w=0.02
+[patrol_node-14] [INFO] [1797339754.103548596] [corridor_patrol]: NAV x=3.09 y=-0.25 yaw=2.28 lane=0.77 commit=1 阻挡距=1.50 段=2 扇区=1.39 宽度=1.05 v=0.10 w=0.02
+[patrol_node-14] [INFO] [1797339755.103549107] [corridor_patrol]: NAV x=3.03 y=-0.18 yaw=2.30 lane=0.77 commit=1 阻挡距=1.45 段=2 扇区=1.33 宽度=1.04 v=0.10 w=0.02
+[patrol_node-14] [WARN] [1797339755.853601286] [corridor_patrol]: 让位车道 y=+0.77 被新出现的障碍挡住（余量 < 0.35 m）→ 换到另一侧
+[patrol_node-14] [WARN] [1797339755.903588397] [corridor_patrol]: 前方障碍簇 y[-0.36,+0.35]（最近 1.38 m）→ 锁定右让位车道 y=-0.87（两侧余量 +0.97/+0.96）
+[patrol_node-14] [INFO] [1797339756.103546314] [corridor_patrol]: NAV x=2.97 y=-0.11 yaw=2.48 lane=-0.87 commit=1 阻挡距=1.38 段=2 扇区=1.25 宽度=1.01 v=0.00 w=0.80
+[patrol_node-14] [INFO] [1797339757.103543125] [corridor_patrol]: NAV x=2.93 y=-0.11 yaw=-3.06 lane=-0.87 commit=1 阻挡距=1.35 段=1 扇区=1.23 宽度=0.98 v=0.08 w=0.80
+[patrol_node-14] [INFO] [1797339758.103499292] [corridor_patrol]: NAV x=2.85 y=-0.14 yaw=-2.54 lane=-0.87 commit=1 阻挡距=1.26 段=1 扇区=1.14 宽度=1.00 v=0.10 w=0.22
+[patrol_node-14] [INFO] [1797339759.103513319] [corridor_patrol]: NAV x=2.77 y=-0.21 yaw=-2.44 lane=-0.87 commit=1 阻挡距=1.18 段=1 扇区=1.07 宽度=1.01 v=0.10 w=0.04
+[patrol_node-14] [INFO] [1797339760.103539115] [corridor_patrol]: NAV x=2.70 y=-0.27 yaw=-2.44 lane=-0.87 commit=1 阻挡距=1.10 段=1 扇区=1.00 宽度=1.05 v=0.10 w=-0.00
+[patrol_node-14] [INFO] [1797339761.153574844] [corridor_patrol]: NAV x=2.62 y=-0.34 yaw=-2.46 lane=-0.87 commit=1 阻挡距=1.03 段=1 扇区=0.94 宽度=1.07 v=0.10 w=-0.01
+[patrol_node-14] [INFO] [1797339762.153555565] [corridor_patrol]: NAV x=2.54 y=-0.39 yaw=-2.48 lane=-0.87 commit=1 阻挡距=0.95 段=1 扇区=0.89 宽度=1.06 v=0.09 w=-0.03
+[patrol_node-14] [INFO] [1797339763.153545057] [corridor_patrol]: NAV x=2.47 y=-0.45 yaw=-2.50 lane=-0.87 commit=1 阻挡距=0.88 段=1 扇区=0.83 宽度=1.07 v=0.10 w=-0.03
+[patrol_node-14] [INFO] [1797339764.153551075] [corridor_patrol]: NAV x=2.39 y=-0.51 yaw=-2.53 lane=-0.87 commit=1 阻挡距=0.80 段=1 扇区=0.78 宽度=1.08 v=0.10 w=-0.04
+[patrol_node-14] [INFO] [1797339765.153521511] [corridor_patrol]: NAV x=2.30 y=-0.57 yaw=-2.57 lane=-0.87 commit=1 阻挡距=0.72 段=1 扇区=0.79 宽度=1.11 v=0.10 w=-0.04
+[patrol_node-14] [INFO] [1797339766.153504373] [corridor_patrol]: NAV x=2.22 y=-0.62 yaw=-2.61 lane=-0.87 commit=1 阻挡距=0.64 段=1 扇区=0.77 宽度=1.13 v=0.13 w=-0.04
+[patrol_node-14] [INFO] [1797339767.153501256] [corridor_patrol]: NAV x=2.04 y=-0.72 yaw=-2.66 lane=-0.87 commit=1 阻挡距=0.46 段=1 扇区=2.86 宽度=1.17 v=0.30 w=-0.12
+[patrol_node-14] [INFO] [1797339768.153540845] [corridor_patrol]: NAV x=1.77 y=-0.83 yaw=-2.87 lane=-0.87 commit=1 阻挡距=0.21 段=1 扇区=2.61 宽度=1.28 v=0.30 w=-0.27
+[patrol_node-14] [INFO] [1797339769.203554985] [corridor_patrol]: NAV x=1.46 y=-0.88 yaw=-3.08 lane=-0.87 commit=1 阻挡距=0.04 段=2 扇区=2.32 宽度=1.29 v=0.30 w=-0.15
+[patrol_node-14] [INFO] [1797339770.203553319] [corridor_patrol]: NAV x=1.17 y=-0.88 yaw=3.12 lane=-0.87 commit=1 阻挡距=inf 段=1 扇区=2.09 宽度=2.64 v=0.30 w=-0.03
+[patrol_node-14] [INFO] [1797339771.203577999] [corridor_patrol]: NAV x=0.87 y=-0.87 yaw=3.12 lane=-0.87 commit=1 阻挡距=1.72 段=1 扇区=1.79 宽度=1.14 v=0.30 w=0.01
+[patrol_node-14] [INFO] [1797339771.403539343] [corridor_patrol]: 已越过障碍，回到航点车道 y=+0.00
+[patrol_node-14] [WARN] [1797339771.453561090] [corridor_patrol]: 前方障碍簇 y[-0.29,+0.24]（最近 1.64 m）→ 锁定右让位车道 y=-0.80（两侧余量 +1.08/+1.03）
+[patrol_node-14] [INFO] [1797339772.203564777] [corridor_patrol]: NAV x=0.58 y=-0.86 yaw=3.07 lane=-0.80 commit=1 阻挡距=1.41 段=1 扇区=1.53 宽度=1.12 v=0.28 w=-0.00
+[patrol_node-14] [INFO] [1797339773.203533322] [corridor_patrol]: NAV x=0.32 y=-0.84 yaw=3.07 lane=-0.80 commit=1 阻挡距=1.17 段=1 扇区=1.29 宽度=1.09 v=0.23 w=0.01
+[patrol_node-14] [INFO] [1797339774.203516661] [corridor_patrol]: NAV x=0.11 y=-0.83 yaw=3.08 lane=-0.80 commit=1 阻挡距=0.96 段=1 扇区=1.11 宽度=1.15 v=0.19 w=0.01
+[patrol_node-14] [INFO] [1797339775.203535073] [corridor_patrol]: NAV x=-0.05 y=-0.82 yaw=3.09 lane=-0.80 commit=1 阻挡距=0.80 段=1 扇区=0.96 宽度=1.12 v=0.15 w=0.01
+[patrol_node-14] [INFO] [1797339776.253576624] [corridor_patrol]: NAV x=-0.20 y=-0.81 yaw=3.10 lane=-0.80 commit=1 阻挡距=0.64 段=1 扇区=0.86 宽度=1.16 v=0.13 w=0.01
+[patrol_node-14] [INFO] [1797339777.253539131] [corridor_patrol]: NAV x=-0.34 y=-0.81 yaw=3.11 lane=-0.80 commit=1 阻挡距=0.50 段=1 扇区=0.76 宽度=1.19 v=0.13 w=0.01
+[patrol_node-14] [INFO] [1797339778.253538462] [corridor_patrol]: NAV x=-0.47 y=-0.80 yaw=3.11 lane=-0.80 commit=1 阻挡距=0.37 段=1 扇区=0.68 宽度=1.20 v=0.13 w=0.02
+[patrol_node-14] [INFO] [1797339779.253548421] [corridor_patrol]: NAV x=-0.61 y=-0.80 yaw=3.12 lane=-0.80 commit=1 阻挡距=0.24 段=1 扇区=0.62 宽度=1.19 v=0.13 w=0.02
+[patrol_node-14] [INFO] [1797339780.253533340] [corridor_patrol]: NAV x=-0.75 y=-0.80 yaw=3.13 lane=-0.80 commit=1 阻挡距=0.10 段=1 扇区=2.94 宽度=1.23 v=0.30 w=0.03
+[patrol_node-14] [INFO] [1797339781.253519733] [corridor_patrol]: NAV x=-1.05 y=-0.79 yaw=-3.14 lane=-0.80 commit=1 阻挡距=0.00 段=1 扇区=2.65 宽度=1.26 v=0.30 w=0.01
+[patrol_node-14] [INFO] [1797339782.253546579] [corridor_patrol]: NAV x=-1.35 y=-0.79 yaw=-3.14 lane=-0.80 commit=1 阻挡距=inf 段=2 扇区=2.33 宽度=2.64 v=0.30 w=-0.00
+[patrol_node-14] [INFO] [1797339783.003545850] [corridor_patrol]: 已越过障碍，回到航点车道 y=+0.00
+[patrol_node-14] [INFO] [1797339783.253572839] [corridor_patrol]: NAV x=-1.61 y=-0.79 yaw=3.01 lane=0.00 commit=0 阻挡距=inf 段=2 扇区=2.07 宽度=2.64 v=0.14 w=-0.80
+[patrol_node-14] [INFO] [1797339784.303595642] [corridor_patrol]: NAV x=-1.77 y=-0.71 yaw=2.41 lane=0.00 commit=0 阻挡距=inf 段=3 扇区=1.94 宽度=2.64 v=0.19 w=-0.22
+[patrol_node-14] [WARN] [1797339785.153585373] [corridor_patrol]: 前方障碍簇 y[-1.27,+0.20]（最近 2.00 m）→ 锁定左让位车道 y=+0.71（两侧余量 +1.12/+0.05）
+[patrol_node-14] [INFO] [1797339785.303527075] [corridor_patrol]: NAV x=-1.91 y=-0.57 yaw=2.32 lane=0.71 commit=1 阻挡距=1.97 段=2 扇区=1.82 宽度=1.15 v=0.19 w=-0.13
+[patrol_node-14] [INFO] [1797339786.303569574] [corridor_patrol]: NAV x=-2.03 y=-0.42 yaw=2.28 lane=0.71 commit=1 阻挡距=1.85 段=2 扇区=1.75 宽度=1.12 v=0.19 w=0.03
+[patrol_node-14] [INFO] [1797339787.303539668] [corridor_patrol]: NAV x=-2.16 y=-0.28 yaw=2.32 lane=0.71 commit=1 阻挡距=1.71 段=2 扇区=1.61 宽度=1.12 v=0.19 w=0.05
+[patrol_node-14] [INFO] [1797339788.303519459] [corridor_patrol]: NAV x=-2.29 y=-0.14 yaw=2.36 lane=0.71 commit=1 阻挡距=1.58 段=2 扇区=1.46 宽度=1.12 v=0.10 w=0.04
+[patrol_node-14] [INFO] [1797339789.303510240] [corridor_patrol]: NAV x=-2.37 y=-0.07 yaw=2.39 lane=0.71 commit=1 阻挡距=1.52 段=2 扇区=1.39 宽度=1.10 v=0.10 w=0.03
+[patrol_node-14] [INFO] [1797339790.303530274] [corridor_patrol]: NAV x=-2.44 y=-0.01 yaw=2.42 lane=0.71 commit=1 阻挡距=1.45 段=2 扇区=1.32 宽度=1.10 v=0.10 w=0.02
+[patrol_node-14] [INFO] [1797339791.303609567] [corridor_patrol]: NAV x=-2.52 y=0.06 yaw=2.44 lane=0.71 commit=1 阻挡距=1.36 段=2 扇区=1.24 宽度=1.10 v=0.10 w=0.02
+[patrol_node-14] [INFO] [1797339792.353553261] [corridor_patrol]: NAV x=-2.60 y=0.12 yaw=2.46 lane=0.71 commit=1 阻挡距=1.29 段=2 扇区=1.16 宽度=1.09 v=0.10 w=0.03
+[patrol_node-14] [INFO] [1797339793.353559180] [corridor_patrol]: NAV x=-2.67 y=0.19 yaw=2.49 lane=0.71 commit=1 阻挡距=1.21 段=2 扇区=1.10 宽度=1.10 v=0.10 w=0.03
+[patrol_node-14] [INFO] [1797339794.353545248] [corridor_patrol]: NAV x=-2.75 y=0.25 yaw=2.51 lane=0.71 commit=1 阻挡距=1.13 段=2 扇区=1.02 宽度=1.09 v=0.10 w=0.03
+[patrol_node-14] [INFO] [1797339795.353545382] [corridor_patrol]: NAV x=-2.84 y=0.30 yaw=2.54 lane=0.71 commit=1 阻挡距=1.05 段=2 扇区=0.97 宽度=1.10 v=0.10 w=0.03
+[patrol_node-14] [INFO] [1797339796.353508028] [corridor_patrol]: NAV x=-2.92 y=0.36 yaw=2.57 lane=0.71 commit=1 阻挡距=0.96 段=2 扇区=0.88 宽度=1.09 v=0.10 w=0.03
+[patrol_node-14] [INFO] [1797339797.353518377] [corridor_patrol]: NAV x=-3.00 y=0.41 yaw=2.60 lane=0.71 commit=1 阻挡距=0.88 段=2 扇区=0.84 宽度=1.09 v=0.10 w=0.04
+[patrol_node-14] [INFO] [1797339798.353525710] [corridor_patrol]: NAV x=-3.09 y=0.46 yaw=2.64 lane=0.71 commit=1 阻挡距=0.79 段=2 扇区=0.77 宽度=1.08 v=0.13 w=0.04
+[patrol_node-14] [INFO] [1797339799.353541913] [corridor_patrol]: NAV x=-3.21 y=0.53 yaw=2.68 lane=0.71 commit=1 阻挡距=0.67 段=2 扇区=0.71 宽度=1.09 v=0.13 w=0.06
+[patrol_node-14] [INFO] [1797339800.403520773] [corridor_patrol]: NAV x=-3.34 y=0.58 yaw=2.74 lane=0.71 commit=1 阻挡距=0.54 段=2 扇区=0.66 宽度=1.09 v=0.13 w=0.08
+[patrol_node-14] [INFO] [1797339801.403555656] [corridor_patrol]: NAV x=-3.46 y=0.63 yaw=2.84 lane=0.71 commit=1 阻挡距=0.42 段=2 扇区=0.64 宽度=1.08 v=0.13 w=0.12
+[patrol_node-14] [INFO] [1797339802.403536110] [corridor_patrol]: NAV x=-3.69 y=0.69 yaw=2.96 lane=0.71 commit=1 阻挡距=0.20 段=2 扇区=4.04 宽度=1.08 v=0.30 w=0.17
+[patrol_node-14] [INFO] [1797339803.403523181] [corridor_patrol]: NAV x=-3.99 y=0.72 yaw=3.10 lane=0.71 commit=1 阻挡距=0.01 段=1 扇区=3.76 宽度=1.25 v=0.30 w=0.10
+[patrol_node-14] [INFO] [1797339804.403535454] [corridor_patrol]: NAV x=-4.29 y=0.72 yaw=-3.13 lane=0.71 commit=1 阻挡距=inf 段=0 扇区=3.46 宽度=2.64 v=0.30 w=0.02
+[patrol_node-14] [INFO] [1797339805.303506224] [corridor_patrol]: 已越过障碍，回到航点车道 y=+0.00
+[patrol_node-14] [INFO] [1797339805.403497687] [corridor_patrol]: NAV x=-4.58 y=0.71 yaw=-3.10 lane=0.00 commit=0 阻挡距=inf 段=0 扇区=3.15 宽度=2.64 v=0.13 w=0.80
+[patrol_node-14] [INFO] [1797339806.403515186] [corridor_patrol]: NAV x=-4.73 y=0.65 yaw=-2.49 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=3.02 宽度=2.64 v=0.19 w=0.29
+[patrol_node-14] [INFO] [1797339807.403513663] [corridor_patrol]: NAV x=-4.87 y=0.52 yaw=-2.39 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=2.87 宽度=2.64 v=0.19 w=-0.04
+[patrol_node-14] [INFO] [1797339808.453549009] [corridor_patrol]: NAV x=-5.06 y=0.36 yaw=-2.49 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=2.74 宽度=2.64 v=0.30 w=-0.18
+[patrol_node-14] [INFO] [1797339809.453535716] [corridor_patrol]: NAV x=-5.32 y=0.20 yaw=-2.68 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=2.53 宽度=2.64 v=0.30 w=-0.22
+[patrol_node-14] [INFO] [1797339810.453553560] [corridor_patrol]: NAV x=-5.59 y=0.09 yaw=-2.87 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=2.30 宽度=2.64 v=0.30 w=-0.18
+[patrol_node-14] [INFO] [1797339811.453537452] [corridor_patrol]: NAV x=-5.89 y=0.04 yaw=-3.01 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=2.05 宽度=2.03 v=0.30 w=-0.11
+[patrol_node-14] [INFO] [1797339812.453541174] [corridor_patrol]: NAV x=-6.18 y=0.01 yaw=-3.09 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=1.79 宽度=2.04 v=0.30 w=-0.06
+[patrol_node-14] [INFO] [1797339813.453518541] [corridor_patrol]: NAV x=-6.48 y=0.00 yaw=-3.13 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=1.53 宽度=2.05 v=0.28 w=-0.02
+[patrol_node-14] [INFO] [1797339814.453495250] [corridor_patrol]: NAV x=-6.75 y=-0.00 yaw=-3.14 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=1.32 宽度=2.04 v=0.24 w=-0.00
+[patrol_node-14] [INFO] [1797339815.453516205] [corridor_patrol]: NAV x=-6.96 y=-0.00 yaw=-3.14 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=1.16 宽度=2.05 v=0.20 w=-0.00
+[patrol_node-14] [INFO] [1797339816.503561265] [corridor_patrol]: NAV x=-7.15 y=-0.00 yaw=3.14 lane=0.00 commit=0 阻挡距=inf 段=1 扇区=1.02 宽度=2.05 v=0.17 w=-0.00
+[patrol_node-14] [INFO] [1797339816.776543571] [corridor_patrol]: 收到 /inspection/enabled=false，立即停车
+[patrol_node-14] [INFO] [1797339839.833854946] [corridor_patrol]: 收到 /inspection/enabled=true，开始/继续巡检（目标 1）
+[patrol_node-14] [INFO] [1797339839.853515429] [corridor_patrol]: NAV x=-7.21 y=-0.00 yaw=3.14 lane=-0.51 commit=0 阻挡距=inf 段=1 扇区=0.99 宽度=2.64 v=0.00 w=0.80
+[patrol_node-14] [INFO] [1797339840.853537409] [corridor_patrol]: NAV x=-7.21 y=0.00 yaw=-2.42 lane=-0.51 commit=0 阻挡距=inf 段=1 扇区=2.65 宽度=2.64 v=0.00 w=0.80
+[patrol_node-14] [INFO] [1797339841.853541936] [corridor_patrol]: NAV x=-7.21 y=-0.01 yaw=-1.68 lane=-0.51 commit=0 阻挡距=inf 段=0 扇区=2.91 宽度=2.64 v=0.11 w=0.80
+[patrol_node-14] [INFO] [1797339842.853526682] [corridor_patrol]: NAV x=-7.15 y=-0.19 yaw=-0.93 lane=-0.51 commit=0 阻挡距=inf 段=0 扇区=2.92 宽度=2.64 v=0.27 w=0.68
+[patrol_node-14] [INFO] [1797339843.853539725] [corridor_patrol]: NAV x=-6.92 y=-0.37 yaw=-0.46 lane=-0.51 commit=0 阻挡距=inf 段=0 扇区=2.69 宽度=2.64 v=0.29 w=0.35
+[patrol_node-14] [INFO] [1797339844.853548560] [corridor_patrol]: NAV x=-6.64 y=-0.46 yaw=-0.21 lane=-0.51 commit=0 阻挡距=inf 段=2 扇区=2.39 宽度=2.64 v=0.30 w=0.19
+[patrol_node-14] [INFO] [1797339845.853490675] [corridor_patrol]: NAV x=-6.35 y=-0.50 yaw=-0.08 lane=-0.51 commit=0 阻挡距=inf 段=2 扇区=2.08 宽度=2.64 v=0.30 w=0.09
+[patrol_node-14] [WARN] [1797339846.403516025] [corridor_patrol]: 前方障碍簇 y[-1.30,-0.69]（最近 1.99 m）→ 锁定左让位车道 y=-0.18（两侧余量 +2.01/+0.02）
+[patrol_node-14] [INFO] [1797339846.553486204] [corridor_patrol]: 到达 bulletin_01（x=-6.14 y=-0.51，残差 0.141 m），开始对准板面
+[patrol_node-14] [INFO] [1797339849.503515572] [corridor_patrol]: 已对准 bulletin_01（yaw 残差 0.095 rad），停靠 3.0 s
+[patrol_node-14] [INFO] [1797339851.576493893] [corridor_patrol]: 收到 /inspection/enabled=false，立即停车

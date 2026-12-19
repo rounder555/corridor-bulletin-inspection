@@ -1,0 +1,44 @@
+{
+  "start": [
+    true,
+    1,
+    ""
+  ],
+  "moved_after_start_m": 1.759,
+  "v_running": 0.3,
+  "pause": [
+    true,
+    2,
+    ""
+  ],
+  "v_paused": 0.0,
+  "drift_while_paused_m": 0.0,
+  "resume": [
+    true,
+    1,
+    ""
+  ],
+  "moved_after_resume_m": 0.178,
+  "v_resumed": 0.0,
+  "estop_on": [
+    true,
+    true
+  ],
+  "v_estop": 0.0,
+  "start_while_estop": [
+    false,
+    4,
+    "estop"
+  ],
+  "estop_off": [
+    true,
+    false
+  ],
+  "stop": [
+    true,
+    0,
+    ""
+  ],
+  "v_stopped": 0.0,
+  "state_after_stop": 0
+}

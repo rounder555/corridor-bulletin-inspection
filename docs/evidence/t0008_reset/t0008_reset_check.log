@@ -1,0 +1,14 @@
+== 1) 把车搬到 (1.5, 0) ==
+   set_entity_state 调用完成（服务返回空）
+   搬后 /odom = (1.50, -0.00)
+== 2) 点一个目标点，确认队列有 1 个 ==
+   /nav/goals = 1 个
+== 3) 下发 RESET（command=4）==
+   RESET accepted=True state=0 msg=
+   RESET 后 /odom = (-8.000, -0.000)；/nav/goals = 0；/trajectory 点数 28、max_x -8.00；/cmd_vel v=0.000；state=0
+============================================================
+回起点(-8,0)  PASS
+路径点清空     PASS
+轨迹清空       PASS
+零速           PASS
+T-0008 重置自检：PASS

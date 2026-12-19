@@ -1,0 +1,59 @@
+{
+  "start": {
+    "accepted": true,
+    "state": 1,
+    "message": ""
+  },
+  "goal_a": {
+    "ok": true,
+    "seconds": 2.85,
+    "pose": [
+      6.399,
+      0.514
+    ],
+    "xy_error_m": 0.107,
+    "min_ball_m": 2.453,
+    "plan_len_m": 0.121,
+    "straight_m": 14.51,
+    "ratio": 0.008
+  },
+  "pause_resume": {
+    "skipped": true
+  },
+  "goal_b": {
+    "ok": true,
+    "seconds": 56.3,
+    "pose": [
+      -7.411,
+      -0.482
+    ],
+    "xy_error_m": 0.112,
+    "min_ball_m": 0.466
+  },
+  "pause": {
+    "accepted": true,
+    "state": 2,
+    "speed_after_2s": 0.0,
+    "drift_4s_m": 0.0157
+  },
+  "resume": {
+    "accepted": true,
+    "state": 1,
+    "move_3s_m": 0.838
+  },
+  "estop": {
+    "accepted": true,
+    "estop": true,
+    "speed_after": 0.0,
+    "drift_m": 0.0155,
+    "start_rejected": true
+  },
+  "stop": {
+    "accepted": true,
+    "state": 0,
+    "speed": 0.0,
+    "nav_state": "paused"
+  },
+  "trace_len": 7861,
+  "peak_speed": 0.303
+}

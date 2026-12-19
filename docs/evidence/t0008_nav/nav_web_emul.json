@@ -1,0 +1,23 @@
+{
+  "start": [
+    6.173,
+    0.465
+  ],
+  "goal": [
+    2.0,
+    0.55
+  ],
+  "arrived": true,
+  "seconds": 58.68,
+  "pose": [
+    2.045,
+    0.571
+  ],
+  "xy_error_m": 0.05,
+  "heartbeats": 60,
+  "inspection_state": 1,
+  "inspection_detail": "",
+  "nav_state": "succeeded",
+  "after_stop_state": 0,
+  "after_stop_speed": 0.0
+}

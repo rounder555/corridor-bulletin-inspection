@@ -1,0 +1,6 @@
+[notice_detection_node-13] [WARN] [1797171072.332643110] [notice_detection]: [sync] frame=009062 stamp=559.941 dt_ms=52.000 state=dropped
+[notice_detection_node-13] [WARN] [1797171072.669729572] [notice_detection]: [sync] frame=009068 stamp=560.291 dt_ms=51.000 state=dropped
+[notice_detection_node-13] [WARN] [1797171073.381613001] [notice_detection]: [sync] frame=009081 stamp=560.991 dt_ms=51.000 state=dropped
+[notice_detection_node-13] [INFO] [1797171073.546586981] [notice_detection]: [sync] frame=009085 stamp=561.191 dt_ms=0.000 state=aligned dets=1 boards=1
+[notice_detection_node-13] [INFO] [1797171073.609789452] [notice_detection]: [sync] frame=009086 stamp=561.242 dt_ms=0.000 state=aligned dets=1 boards=1
+[notice_detection_node-13] [INFO] [1797171073.660549078] [notice_detection]: [sync] frame=009087 stamp=561.291 dt_ms=0.000 state=aligned dets=1 boards=1

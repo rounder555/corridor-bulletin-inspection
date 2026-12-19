@@ -1,0 +1,61 @@
+======================================================================
+1) AC-10 旁证  ros2 node info /corridor_patrol
+======================================================================
+/corridor_patrol
+  Subscribers:
+    /clock: rosgraph_msgs/msg/Clock
+    /inspection/enabled: std_msgs/msg/Bool
+    /inspection/state: corridor_interfaces/msg/InspectionState
+    /odom: nav_msgs/msg/Odometry
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /scan: sensor_msgs/msg/LaserScan
+  Publishers:
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /patrol/blocked: std_msgs/msg/Bool
+    /patrol/cmd_vel: geometry_msgs/msg/Twist
+    /rosout: rcl_interfaces/msg/Log
+  Service Servers:
+    /corridor_patrol/describe_parameters: rcl_interfaces/srv/DescribeParameters
+    /corridor_patrol/get_parameter_types: rcl_interfaces/srv/GetParameterTypes
+    /corridor_patrol/get_parameters: rcl_interfaces/srv/GetParameters
+    /corridor_patrol/list_parameters: rcl_interfaces/srv/ListParameters
+    /corridor_patrol/set_parameters: rcl_interfaces/srv/SetParameters
+    /corridor_patrol/set_parameters_atomically: rcl_interfaces/srv/SetParametersAtomically
+  Service Clients:
+
+  Action Servers:
+
+  Action Clients:
+
+
+AC-10 判定：订阅/发布中出现 /camera/* 的行数 = 0（应为 0）
+======================================================================
+2) AC-8②  /scan 与 /odom 实测频率（10 s）
+======================================================================
+/scan = 11.31 Hz（≥9）  /odom = 92.06 Hz（≥20）
+======================================================================
+3) AC-8①  一轮巡检：4 个停靠点到达
+======================================================================
+START accepted=True state=1 msg=
+  进入 bulletin_01 0.60 m 窗口于 (-6.60,-0.50)，t=5.6 s
+  停稳 bulletin_01（7.4 s）
+  进入 bulletin_03 0.60 m 窗口于 (-2.58,0.64)，t=37.3 s
+  停稳 bulletin_03（38.9 s）
+  进入 bulletin_02 0.60 m 窗口于 (1.40,-0.51)，t=59.4 s
+  停稳 bulletin_02（61.1 s）
+  进入 bulletin_04 0.60 m 窗口于 (5.52,0.16)，t=92.7 s
+  停稳 bulletin_04（94.4 s）
+停靠到达 4/4：['bulletin_01', 'bulletin_02', 'bulletin_03', 'bulletin_04']
+识别输出 /perception/notice_detections 共 3544 条（T-0003 已取消，仅旁证）
+======================================================================
+4) AC-8③  跑动中急停 → /cmd_vel 归零耗时（≤0.5 s）
+======================================================================
+急停 accepted=True；急停前线速 0.19 m/s；/cmd_vel 归零耗时 = 0.00 s
+======================================================================
+5) AC-8 三项汇总
+======================================================================
+①  停靠到达      4/4  → PASS
+②  传感器频率    /scan 11.31 Hz、/odom 92.06 Hz → PASS
+③  急停零速      0.00 s → PASS
+AC-8 总判定：PASS
+最终位置 (5.92, 0.41)

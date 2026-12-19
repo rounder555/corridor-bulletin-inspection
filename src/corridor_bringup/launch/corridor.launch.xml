@@ -1,0 +1,138 @@
+<launch>
+  <!-- 总启动（原 corridor.launch.py 的 XML 版，D-038 / D-056 / D-057）
+       mode:=nav 静态地图 + 点位导航（默认）| map:=建图 | patrol:=旧固定航点巡检 -->
+
+  <arg name="use_rviz" default="true"/>
+  <arg name="gui" default="true"/>
+  <arg name="rviz_display" default=":0"/>
+  <arg name="gpu_accel" default="true"/>
+  <arg name="web" default="true"/>
+  <arg name="rosbridge_port" default="9091"/>
+  <arg name="mode" default="nav"/>
+  <arg name="record" default="true"/>
+
+  <let name="robot_description"
+       value="$(command 'xacro $(find-pkg-share corridor_description)/urdf/corridor_robot.xacro')"/>
+  <!-- T-0005：结构化日志落 <ws>/logs（从 share 目录上溯 4 级，不写死个人路径） -->
+  <let name="record_dir" value="$(find-pkg-share corridor_bringup)/../../../../logs"/>
+
+  <!-- 1) Gazebo 场景 -->
+  <include file="$(find-pkg-share corridor_gazebo)/launch/gazebo.launch.xml">
+    <arg name="gui" value="$(var gui)"/>
+    <arg name="gpu_accel" value="$(var gpu_accel)"/>
+  </include>
+
+  <!-- 2) robot_state_publisher -->
+  <node pkg="robot_state_publisher" exec="robot_state_publisher" output="screen">
+    <param name="robot_description" value="$(var robot_description)" type="str"/>
+    <param name="use_sim_time" value="true"/>
+  </node>
+
+  <!-- 3) 在 Gazebo 中生成机器人（起点 x=-8, 朝向 +x）；
+       注：spawn_entity.py 是 gazebo_ros 官方工具，非本项目代码 -->
+  <node pkg="gazebo_ros" exec="spawn_entity.py" name="spawn_entity" output="screen"
+        args="-entity corridor_robot -topic robot_description -x -8.0 -y 0.0 -z 0.05 -Y 0.0"/>
+
+  <!-- 4) 静态 TF：map -> odom（恒等），仅 patrol 模式；nav 模式由 nav.launch.xml 提供 -->
+  <group if="$(eval &quot;'$(var mode)' == 'patrol'&quot;)">
+    <node pkg="tf2_ros" exec="static_transform_publisher" name="static_map_to_odom"
+          args="0 0 0 0 0 0 map odom" output="screen">
+      <param name="use_sim_time" value="true"/>
+    </node>
+  </group>
+
+  <!-- 4b/4c) 相机光学坐标系（REP-103） -->
+  <node pkg="tf2_ros" exec="static_transform_publisher" name="static_color_optical"
+        args="0 0 0 -1.5707963 0 -1.5707963 camera_link camera_color_optical_frame"
+        output="screen">
+    <param name="use_sim_time" value="true"/>
+  </node>
+  <node pkg="tf2_ros" exec="static_transform_publisher" name="static_depth_optical"
+        args="0 0 0 -1.5707963 0 -1.5707963 camera_link camera_depth_optical_frame"
+        output="screen">
+    <param name="use_sim_time" value="true"/>
+  </node>
+
+  <!-- 4d) 相机 frame_id 改写 -->
+  <node pkg="corridor_bringup" exec="camera_frame_republisher" output="screen">
+    <param name="use_sim_time" value="true"/>
+  </node>
+
+  <!-- 4e) 深度图降采样生成点云 -->
+  <node pkg="corridor_bringup" exec="depth_points_publisher" output="screen">
+    <param name="use_sim_time" value="true"/>
+  </node>
+
+  <!-- 4f) /gazebo/get_world_properties 服务补全 -->
+  <node pkg="corridor_bringup" exec="world_properties_server" output="screen">
+    <param name="use_sim_time" value="true"/>
+  </node>
+
+  <!-- 5) 结构化日志（T-0005） -->
+  <group if="$(var record)">
+    <node pkg="corridor_bringup" exec="record_node" output="screen">
+      <param name="use_sim_time" value="true"/>
+      <param name="record.dir" value="$(var record_dir)"/>
+      <param name="logging.rate_hz" value="10.0"/>
+    </node>
+  </group>
+
+  <!-- 5b) odom -> trajectory -->
+  <node pkg="corridor_bringup" exec="odom_path_publisher" output="screen">
+    <param name="use_sim_time" value="true"/>
+  </node>
+
+  <!-- 5c) 行人运动驱动 -->
+  <node pkg="corridor_bringup" exec="pedestrian_mover" output="screen">
+    <param name="use_sim_time" value="true"/>
+  </node>
+
+  <!-- 6) 巡检控制面（/cmd_vel 唯一发布者） -->
+  <node pkg="corridor_control" exec="inspection_control_node" name="inspection_control"
+        output="screen">
+    <param from="$(find-pkg-share corridor_bringup)/config/corridor_params.yaml"/>
+    <param name="use_sim_time" value="true"/>
+  </node>
+
+  <!-- 6b) 公告栏候选检测 -->
+  <node pkg="corridor_perception" exec="notice_detection_node" name="notice_detection"
+        output="screen">
+    <param from="$(find-pkg-share corridor_bringup)/config/corridor_params.yaml"/>
+    <param name="use_sim_time" value="true"/>
+  </node>
+
+  <!-- 6c) 固定航点巡检（仅 patrol 模式） -->
+  <group if="$(eval &quot;'$(var mode)' == 'patrol'&quot;)">
+    <node pkg="corridor_patrol" exec="patrol_node" name="corridor_patrol" output="screen">
+      <param from="$(find-pkg-share corridor_bringup)/config/corridor_params.yaml"/>
+      <param name="use_sim_time" value="true"/>
+    </node>
+  </group>
+
+  <!-- 6d) Nav2 导航栈（仅 nav 模式） -->
+  <group if="$(eval &quot;'$(var mode)' == 'nav'&quot;)">
+    <include file="$(find-pkg-share corridor_navigation)/launch/nav.launch.xml"/>
+  </group>
+
+  <!-- 6e) SLAM 建图（仅 map 模式） -->
+  <group if="$(eval &quot;'$(var mode)' == 'map'&quot;)">
+    <include file="$(find-pkg-share corridor_navigation)/launch/mapping.launch.xml"/>
+  </group>
+
+  <!-- 7) 网页接入：rosbridge websocket -->
+  <group if="$(var web)">
+    <node pkg="rosbridge_server" exec="rosbridge_websocket" output="screen">
+      <param name="port" value="$(var rosbridge_port)"/>
+      <param name="use_sim_time" value="true"/>
+    </node>
+  </group>
+
+  <!-- 8) RViz2 只读展示窗（WSLg；窗口大小由用户首次拖拽一次，D-057） -->
+  <group if="$(var use_rviz)">
+    <node pkg="rviz2" exec="rviz2" name="rviz2" output="screen"
+          args="-d $(find-pkg-share corridor_bringup)/rviz/corridor.rviz">
+      <param name="use_sim_time" value="true"/>
+      <env name="DISPLAY" value="$(var rviz_display)"/>
+    </node>
+  </group>
+</launch>

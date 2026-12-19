@@ -1,0 +1,4 @@
+scenario,trial,passes,min_surface_m,contacts,max_stop_s,total_s,peak_linear,peak_angular,reaction_s,pass_width_m,note
+baseline,1,0,inf,0,1.0,165.7,0.3,0.8,,,无障碍基线
+ac1,1,6,0.299,0,2.5,224.0,0.3,0.8,,1.32,"垃圾桶(-1.0,0)+花盆(1.4,0) 路线中心；横截面可通行宽度 2.70/2.64 m ≥0.98"
+ac3,1,14,-0.007,73,232.2,400.0,0.3,0.8,,,行人迎面 0.30 m/s，实际交会 10 次

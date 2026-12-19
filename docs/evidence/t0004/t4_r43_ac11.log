@@ -1,0 +1,13 @@
+[t0004] 启动仿真（headless, mode:=patrol）…
+[t0004] 仿真就绪：odom + /spawn_entity
+[t0004] 场景：baseline,ac11
+[baseline] 无障碍一轮 ...
+  → 173.6 s
+[ac11] 窄缝 0.70 m 阻塞上报 ...
+  → 窄缝 0.70 m；阻塞→停稳 0.0 s，停后 5 s 位移 0.003 m，停后最小线速 +0.00 m/s，detail(停稳时)='blocked: no passable width' detail(阻塞首帧)='' → PASS
+CSV → logs/r43_ac11.csv
+{'scenario': 'baseline', 'trial': 1, 'passes': 0, 'min_surface_m': 'inf', 'contacts': 0, 'max_stop_s': 1.0, 'stop_total_s': 1.8, 'total_s': 173.6, 'peak_linear': 0.3, 'peak_angular': 0.8, 'reaction_s': '', 'note': '无障碍基线'}
+{'scenario': 'ac11', 'trial': 1, 'passes': 0, 'min_surface_m': 0.196, 'contacts': 0, 'max_stop_s': 10.1, 'stop_total_s': 10.1, 'total_s': 0.0, 'peak_linear': 0.0, 'peak_angular': 0.8, 'reaction_s': '', 'pass_width_m': 0.75, 'note': "窄缝 0.70 m；阻塞→停稳 0.0 s，停后 5 s 位移 0.003 m，停后最小线速 +0.00 m/s，detail(停稳时)='blocked: no passable width' detail(阻塞首帧)='' → PASS"}
+[t0004] CSV: logs/r43_ac11.csv
+[t0004] 关闭本次启动的仿真（只结束自己的进程树）…
+scripts/run_t0004_eval.sh: line 50:   573 Killed                  ros2 launch corridor_bringup corridor.launch.py mode:=patrol gui:=false use_rviz:=false > "$LAUNCH_LOG" 2>&1

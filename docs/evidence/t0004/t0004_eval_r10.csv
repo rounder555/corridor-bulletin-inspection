@@ -1,0 +1,4 @@
+scenario,trial,passes,min_surface_m,contacts,max_stop_s,total_s,peak_linear,peak_angular,reaction_s,pass_width_m,note
+baseline,1,0,inf,0,1.0,165.9,0.3,0.8,,,无障碍基线
+ac1,1,28,0.34,0,7.8,320.0,0.3,0.8,,1.32,"垃圾桶(-1.0,0)+花盆(1.4,0) 路线中心；横截面可通行宽度 2.70/2.64 m ≥0.98"
+ac11,1,0,1.073,0,6.0,0.0,0.28,0.8,,0.75,窄缝 0.70 m；阻塞→停稳 0.0 s，停后 5 s 位移 0.006 m，停后最小线速 +0.00 m/s，detail='blocked: no passable width' → PASS

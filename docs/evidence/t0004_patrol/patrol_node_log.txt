@@ -1,0 +1,15 @@
+[patrol_node-14] [INFO] [1797231109.823958666] [corridor_patrol]: 巡检节点就绪：9 个目标点，速度 0.30 m/s，停靠 3.0 s，障碍停车距离 0.60 m
+[patrol_node-14] [INFO] [1797231173.124047039] [corridor_patrol]: 到达 bulletin_01（x=-6.14 y=-0.49，残差 0.144 m），开始对准板面
+[patrol_node-14] [INFO] [1797231176.524105947] [corridor_patrol]: 已对准 bulletin_01（yaw 残差 0.089 rad），停靠 3.0 s
+[patrol_node-14] [INFO] [1797231188.724063201] [corridor_patrol]: 经过 pass_ball_0（x=-4.13 y=0.73，残差 0.146 m）
+[patrol_node-14] [INFO] [1797231196.024081117] [corridor_patrol]: 到达 bulletin_03（x=-2.13 y=0.53，残差 0.129 m），开始对准板面
+[patrol_node-14] [INFO] [1797231198.824050220] [corridor_patrol]: 已对准 bulletin_03（yaw 残差 -0.096 rad），停靠 3.0 s
+[patrol_node-14] [INFO] [1797231217.324042499] [corridor_patrol]: 到达 bulletin_02（x=1.86 y=-0.48，残差 0.141 m），开始对准板面
+[patrol_node-14] [INFO] [1797231220.924087920] [corridor_patrol]: 已对准 bulletin_02（yaw 残差 0.086 rad），停靠 3.0 s
+[patrol_node-14] [INFO] [1797231233.124065567] [corridor_patrol]: 经过 pass_ball_1（x=3.85 y=-0.77，残差 0.148 m）
+[patrol_node-14] [INFO] [1797231241.724068470] [corridor_patrol]: 到达 bulletin_04（x=5.88 y=0.43，残差 0.148 m），开始对准板面
+[patrol_node-14] [INFO] [1797231245.824069092] [corridor_patrol]: 已对准 bulletin_04（yaw 残差 -0.109 rad），停靠 3.0 s
+[patrol_node-14] [INFO] [1797231257.424082730] [corridor_patrol]: 经过 pass_ball_1_back（x=4.10 y=-0.74，残差 0.120 m）
+[patrol_node-14] [INFO] [1797231285.324094073] [corridor_patrol]: 经过 pass_ball_0_back（x=-3.86 y=0.77，残差 0.138 m）
+[patrol_node-14] [INFO] [1797231299.124030606] [corridor_patrol]: 经过 start（x=-7.88 y=0.03，残差 0.125 m）
+[patrol_node-14] [INFO] [1797231299.124128182] [corridor_patrol]: 已巡检完一轮（4 块公告栏 + 回起点），5.0 s 后自动开始下一轮

@@ -1,0 +1,2 @@
+scenario,trial,passes,min_surface_m,contacts,max_stop_s,total_s,peak_linear,peak_angular,reaction_s,note
+ac1,1,6,0.208,0,2.5,320.0,0.3,0.8,,"垃圾桶(-5,0)+花盆(1,0) 路线中心"

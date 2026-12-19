@@ -1,0 +1,18 @@
+
+Files:             run_20261217_184815_0.db3
+Bag size:          1.3 GiB
+Storage id:        sqlite3
+Duration:          28.102609964s
+Start:             Dec 17 2026 18:48:24.539819291 (1797504504.539819291)
+End:               Dec 17 2026 18:48:52.642429255 (1797504532.642429255)
+Messages:          6633
+Topic information: Topic: /scan | Type: sensor_msgs/msg/LaserScan | Count: 314 | Serialization Format: cdr
+                   Topic: /odom | Type: nav_msgs/msg/Odometry | Count: 2635 | Serialization Format: cdr
+                   Topic: /perception/debug_image | Type: sensor_msgs/msg/Image | Count: 150 | Serialization Format: cdr
+                   Topic: /cmd_vel | Type: geometry_msgs/msg/Twist | Count: 563 | Serialization Format: cdr
+                   Topic: /camera/color/image_raw | Type: sensor_msgs/msg/Image | Count: 478 | Serialization Format: cdr
+                   Topic: /perception/notice_detections | Type: corridor_interfaces/msg/NoticeDetection | Count: 931 | Serialization Format: cdr
+                   Topic: /camera/depth/points | Type: sensor_msgs/msg/PointCloud2 | Count: 531 | Serialization Format: cdr
+                   Topic: /camera/depth/image_raw | Type: sensor_msgs/msg/Image | Count: 469 | Serialization Format: cdr
+                   Topic: /camera/color/camera_info | Type: sensor_msgs/msg/CameraInfo | Count: 562 | Serialization Format: cdr
+

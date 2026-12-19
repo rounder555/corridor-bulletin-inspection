@@ -1,0 +1,2 @@
+scenario,trial,passes,min_surface_m,contacts,max_stop_s,total_s,peak_linear,peak_angular,reaction_s,pass_width_m,note
+baseline,1,0,inf,0,1.0,180.1,0.3,0.8,,,无障碍基线

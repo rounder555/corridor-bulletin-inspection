@@ -1,0 +1,2 @@
+scenario,trial,passes,min_surface_m,contacts,max_stop_s,total_s,peak_linear,peak_angular,reaction_s,pass_width_m,note
+ac2,1,15,0.545,0,7.7,245.7,0.3,0.8,,1.38,"3 个 0.4x0.4x0.6 未知箱子 (-2.4,-0.30)/(0,+0.30)/(2.4,+0.30)，相互间隔 2.4 m、距停靠点 ≥0.58 m（D-046）"

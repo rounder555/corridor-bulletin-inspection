@@ -1,0 +1,11 @@
+<launch>
+  <!-- T-0008 建图：slam_toolbox 在线异步建图（原 mapping.launch.py 的 XML 版）
+       存图：ros2 run nav2_map_server map_saver_cli -f <ws>/src/corridor_navigation/maps/corridor -->
+  <arg name="params_file"
+       default="$(find-pkg-share corridor_navigation)/config/slam_params.yaml"/>
+
+  <node pkg="slam_toolbox" exec="async_slam_toolbox_node" name="slam_toolbox" output="screen">
+    <param from="$(var params_file)"/>
+    <param name="use_sim_time" value="true"/>
+  </node>
+</launch>

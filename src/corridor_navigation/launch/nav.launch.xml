@@ -1,0 +1,62 @@
+<launch>
+  <!-- T-0008 导航栈：静态地图 + Nav2 + nav_bridge（C++）（原 nav.launch.py 的 XML 版）
+       map->odom 用恒等静态 TF；/cmd_vel 仍只有 inspection_control 一个发布者，
+       Nav2 controller/behavior 的 cmd_vel 已 remap 到 /nav/cmd_vel_unused（D-056）。 -->
+  <arg name="map" default="$(find-pkg-share corridor_navigation)/maps/corridor.yaml"/>
+  <arg name="nav2_params" default="$(find-pkg-share corridor_navigation)/config/nav2_params.yaml"/>
+
+  <node pkg="nav2_map_server" exec="map_server" name="map_server" output="screen">
+    <param from="$(var nav2_params)"/>
+    <param name="use_sim_time" value="true"/>
+    <param name="yaml_filename" value="$(var map)"/>
+  </node>
+
+  <node pkg="tf2_ros" exec="static_transform_publisher" name="static_map_to_odom"
+        args="0 0 0 0 0 0 map odom" output="screen">
+    <param name="use_sim_time" value="true"/>
+  </node>
+
+  <node pkg="nav2_controller" exec="controller_server" name="controller_server" output="screen">
+    <param from="$(var nav2_params)"/>
+    <param name="use_sim_time" value="true"/>
+    <remap from="/cmd_vel" to="/nav/cmd_vel_unused"/>
+  </node>
+
+  <node pkg="nav2_planner" exec="planner_server" name="planner_server" output="screen">
+    <param from="$(var nav2_params)"/>
+    <param name="use_sim_time" value="true"/>
+  </node>
+
+  <node pkg="nav2_behaviors" exec="behavior_server" name="behavior_server" output="screen">
+    <param from="$(var nav2_params)"/>
+    <param name="use_sim_time" value="true"/>
+    <remap from="/cmd_vel" to="/nav/cmd_vel_unused"/>
+  </node>
+
+  <node pkg="nav2_bt_navigator" exec="bt_navigator" name="bt_navigator" output="screen">
+    <param from="$(var nav2_params)"/>
+    <param name="use_sim_time" value="true"/>
+  </node>
+
+  <node pkg="nav2_lifecycle_manager" exec="lifecycle_manager"
+        name="lifecycle_manager_localization" output="screen">
+    <param name="use_sim_time" value="true"/>
+    <param name="autostart" value="true"/>
+    <param name="node_names" value="['map_server']"/>
+    <param name="bond_timeout" value="0.0"/>
+  </node>
+
+  <node pkg="nav2_lifecycle_manager" exec="lifecycle_manager"
+        name="lifecycle_manager_navigation" output="screen">
+    <param name="use_sim_time" value="true"/>
+    <param name="autostart" value="true"/>
+    <param name="node_names"
+           value="['controller_server', 'planner_server', 'behavior_server', 'bt_navigator']"/>
+    <param name="bond_timeout" value="0.0"/>
+  </node>
+
+  <!-- 点位导航桥（C++）：/goal_pose → 闭环航向控制 + 激光避障 → /patrol/cmd_vel -->
+  <node pkg="corridor_navigation" exec="nav_bridge_node" name="nav_bridge" output="screen">
+    <param name="use_sim_time" value="true"/>
+  </node>
+</launch>

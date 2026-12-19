@@ -1,0 +1,8 @@
+# 巡检命令（T-0007，字段冻结见 docs/INTERFACES.md §8）
+uint8 command                   # 0=START 1=PAUSE 2=RESUME 3=STOP 4=RESET 5=SET_SPEED 6=ENTER_MANUAL 7=EXIT_MANUAL
+float32 speed_limit_mps         # 仅 5/6 生效，允许 0.10-0.50，越界按边界裁剪
+string client_id                # 客户端标识（网页生成 UUID）
+---
+bool accepted                   # 是否执行
+uint8 state                     # 执行后状态（同 InspectionState.state）
+string message                  # 拒绝原因短码：busy / estop / patrol_unavailable / invalid_speed / already_running

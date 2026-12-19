@@ -1,0 +1,29 @@
+[t0004] 启动仿真（headless, mode:=patrol）…
+[t0004] 仿真就绪：odom + /spawn_entity
+[t0004] 场景：baseline,ac11,ac1,ac2,ac3,ac4,ac5
+[baseline] 无障碍一轮 ...
+  → 165.8 s
+[ac11] 窄缝 0.70 m 阻塞上报 ...
+  → 窄缝 0.70 m；阻塞→停稳 0.0 s，停后 5 s 位移 0.000 m，停后最小线速 +0.00 m/s，detail='blocked: no passable width' → PASS
+[ac1] 已知静态障碍 ...
+  → 0.573
+[ac2] 未知静态障碍 ×3 ...
+  → 0.604
+[ac3] 行人迎面 ...
+  → 0.38
+[ac4] 行人横穿 ...
+  → 1.317
+[ac5] ±50°/1.0 m 反应延迟 ...
+CSV → logs/t0004_eval_r26.csv
+{'scenario': 'baseline', 'trial': 1, 'passes': 0, 'min_surface_m': 'inf', 'contacts': 0, 'max_stop_s': 1.0, 'total_s': 165.8, 'peak_linear': 0.3, 'peak_angular': 0.8, 'reaction_s': '', 'note': '无障碍基线'}
+{'scenario': 'ac11', 'trial': 1, 'passes': 0, 'min_surface_m': 0.229, 'contacts': 0, 'max_stop_s': 10.0, 'total_s': 0.0, 'peak_linear': 0.0, 'peak_angular': 0.8, 'reaction_s': '', 'pass_width_m': 0.75, 'note': "窄缝 0.70 m；阻塞→停稳 0.0 s，停后 5 s 位移 0.000 m，停后最小线速 +0.00 m/s，detail='blocked: no passable width' → PASS"}
+{'scenario': 'ac1', 'trial': 1, 'passes': 6, 'min_surface_m': 0.573, 'contacts': 0, 'max_stop_s': 1.0, 'total_s': 194.5, 'peak_linear': 0.3, 'peak_angular': 0.8, 'reaction_s': '', 'pass_width_m': 1.32, 'note': '垃圾桶(-1.0,0)+花盆(0.8,0) 路线中心；横截面可通行宽度 2.70/2.64 m ≥0.98'}
+{'scenario': 'ac2', 'trial': 1, 'passes': 24, 'min_surface_m': 0.604, 'contacts': 0, 'max_stop_s': 0.3, 'total_s': 320.0, 'peak_linear': 0.3, 'peak_angular': 0.8, 'reaction_s': '', 'pass_width_m': 1.38, 'note': '3 个 0.4x0.4x0.6 未知箱子 (-2.4,-0.30)/(0,+0.30)/(2.4,+0.30)，相互间隔 2.4 m、距停靠点 ≥0.58 m（D-046）'}
+{'scenario': 'ac3', 'trial': 1, 'passes': 6, 'min_surface_m': 0.38, 'contacts': 0, 'max_stop_s': 2.5, 'total_s': 209.5, 'peak_linear': 0.3, 'peak_angular': 0.8, 'reaction_s': '', 'note': '行人迎面 0.30 m/s，实际交会 3 次'}
+{'scenario': 'ac4', 'trial': 1, 'passes': 3, 'min_surface_m': 1.317, 'contacts': 0, 'max_stop_s': 1.0, 'total_s': 176.8, 'peak_linear': 0.3, 'peak_angular': 0.8, 'reaction_s': '', 'note': '行人横穿 3 次，时长上限 249 s → 满足'}
+{'scenario': 'ac5', 'trial': 1, 'passes': 0, 'min_surface_m': '', 'contacts': 0, 'max_stop_s': '', 'total_s': '', 'peak_linear': 0.3, 'peak_angular': 0.8, 'reaction_s': 0.28, 'note': '障碍 1.0 m / ±50° 打点 #1'}
+{'scenario': 'ac5', 'trial': 2, 'passes': 0, 'min_surface_m': '', 'contacts': 0, 'max_stop_s': '', 'total_s': '', 'peak_linear': 0.3, 'peak_angular': 0.8, 'reaction_s': 0.1, 'note': '障碍 1.0 m / ±50° 打点 #2'}
+{'scenario': 'ac5', 'trial': 3, 'passes': 0, 'min_surface_m': '', 'contacts': 0, 'max_stop_s': '', 'total_s': '', 'peak_linear': 0.3, 'peak_angular': 0.8, 'reaction_s': 0.22, 'note': '障碍 1.0 m / ±50° 打点 #3'}
+{'scenario': 'ac5', 'trial': 4, 'passes': 0, 'min_surface_m': '', 'contacts': 0, 'max_stop_s': '', 'total_s': '', 'peak_linear': 0.3, 'peak_angular': 0.8, 'reaction_s': 0.2, 'note': '障碍 1.0 m / ±50° 打点 #4'}
+[t0004] CSV: logs/t0004_eval_r26.csv
+[t0004] 关闭本次启动的仿真（只结束自己的进程树）…

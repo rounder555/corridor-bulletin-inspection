@@ -1,0 +1,6 @@
+# Gazebo ROS 节点 (/gazebo, 由 libgazebo_ros_init.so 创建) 参数
+# publish_rate: /clock 话题的发布节流频率 (Hz)。默认 10Hz, 提高以满足 AC-1 (/clock >= 20Hz)。
+# 必须在节点加载前通过 gzserver --params-file 传入 (运行时 ros2 param set 不会重建 throttler)。
+/gazebo:
+  ros__parameters:
+    publish_rate: 50.0

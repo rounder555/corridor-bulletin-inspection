@@ -1,0 +1,6 @@
+window=60 s  frames=965  aligned=825  dropped=140
+dt_p50=0.000 ms  dt_p95=50.000 ms  dt_max=50.000 ms
+dropped_dt: min=51.000 max=1800.000
+dropped_lines=140  dropped_lines_with_dt_gt50=140
+aligned_dt_gt50=0 (应为 0)
+drop_rate=14.5%
